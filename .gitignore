@@ -1,0 +1,24 @@
+# Private: credentials and personal agent notes
+.env*
+CLAUDE.local.md
+
+# Private: raw source reads, their cache, and the scripts that fetch and assemble them
+_work/n8n/
+_work/n8n_get.py
+_work/list_workflows.py
+_work/data/pe.pkl
+_work/data/load_pe.py
+_work/data/build.py
+_work/data/insp.py
+_work/data/insp2.py
+_work/data/rep.py
+
+# Local clone of the UI stylesheet (its own repository)
+_ref/
+
+# Test driver dependencies and screenshots
+_work/tools/node_modules/
+_work/tools/out/
+
+__pycache__/
+*.pyc

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" style="font-size:16px">
+<!--
+  Metalium · Nesting — interactive demo (single file, built @BUILD_STAMP@).
+  Source: _work/app/ (build.py assembles this file). All data inline; no network requests.
+  Look: obsidian-ui.css (Obsidian 1.15.1 default theme) + css/app.css.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'">
+<title>Metalium · Nesting</title>
+<style>
+/*@OBSIDIAN_CSS@*/
+</style>
+<style>
+/*@APP_CSS@*/
+</style>
+</head>
+<body class="theme-dark mod-windows styled-scrollbars show-inline-title show-view-header is-focused">
+<div class="app-container" id="app"></div>
+<script type="application/json" id="demo-data">@DEMO_DATA@</script>
+<script type="application/json" id="excel-raw">@EXCEL_RAW@</script>
+<script>window.BUILD_STAMP = "@BUILD_STAMP@";</script>
+<!--@SCRIPTS@-->
+<script>App.boot();</script>
+</body>
+</html>

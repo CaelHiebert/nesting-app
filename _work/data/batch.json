@@ -1,0 +1,7140 @@
+{
+  "source_file": "Orden de producción (mrp.production) (23).xlsx",
+  "row_count": 257,
+  "lines": [
+    {
+      "ref": "TK08843",
+      "part_no": "GN-B84.2",
+      "product_name": "GN-B84.2 / CANAL 3 DE 5.20 KG/M X 23.5",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 23.5,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 12.8,
+      "theoretical_kg": 12.42
+    },
+    {
+      "ref": "TK08842",
+      "part_no": "GN-B84",
+      "product_name": "GN-B84 / CANAL 3 DE 5.20 KG/M X 13.5",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 13.5,
+      "qty": 20,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 36.4,
+      "theoretical_kg": 35.66
+    },
+    {
+      "ref": "TK08841",
+      "part_no": "GN-B86",
+      "product_name": "GN-B86 / SOLERA 2 X 3/8 X 4.3125",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 4.3125,
+      "qty": 81,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL1, HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 34.02,
+      "theoretical_kg": 33.63
+    },
+    {
+      "ref": "TK08840",
+      "part_no": "GN-B85",
+      "product_name": "GN-B85 / SOLERA 2 X 3/8 X 10",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 10.0,
+      "qty": 81,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL1, HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 79.38,
+      "theoretical_kg": 77.98
+    },
+    {
+      "ref": "TK08839",
+      "part_no": "CGT-E18.3",
+      "product_name": "CGT-E18.3 / PTR 1 1/4 X 1 1/4 CAL 12 X 33.98",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 33.98,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "NL2",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 9.68,
+      "theoretical_kg": 8.35
+    },
+    {
+      "ref": "TK08838",
+      "part_no": "CGT-E18.2",
+      "product_name": "CGT-E18.2 / PTR 1 1/4 X 1 1/4 CAL 12 X 44.98",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 44.98,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "NL2",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 11.62,
+      "theoretical_kg": 11.06
+    },
+    {
+      "ref": "TK08837",
+      "part_no": "CGT-E17",
+      "product_name": "CGT-E17 / PTR 1 1/4 X 1 1/4 CAL 12 X 71.42",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 71.42,
+      "qty": 8,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "NL2",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 38.72,
+      "theoretical_kg": 35.12
+    },
+    {
+      "ref": "TK08836",
+      "part_no": "CGT-E15.3",
+      "product_name": "CGT-E15.3 / TUBO 3/4 CED 40 X 92.50",
+      "profile_desc": "TUBO 3/4 CED 40",
+      "length_in": 92.5,
+      "qty": 1,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "NS3",
+      "stock_code": "250305000",
+      "stock_name": "TUBO 3/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.78,
+      "component_kg": 4.89,
+      "theoretical_kg": 3.83
+    },
+    {
+      "ref": "TK08835",
+      "part_no": "SP-14-00099-15.31",
+      "product_name": "SP-14-00099-15.31 / CANAL 3 DE 6.10 KG/M X 15.313",
+      "profile_desc": "CANAL 3 DE 6.10 KG/M",
+      "length_in": 15.313,
+      "qty": 144,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "KL1",
+      "stock_code": "200102000",
+      "stock_name": "CANAL 3 X 6.1 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 74.42,
+      "component_kg": 345.71,
+      "theoretical_kg": 341.65
+    },
+    {
+      "ref": "TK08834",
+      "part_no": "A002939-02",
+      "product_name": "A002939-02 / ANGULO 3 X 3 X CAL 1/4 X 106.125",
+      "profile_desc": "ANGULO 3 X 3 X CAL 1/4",
+      "length_in": 106.125,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "KL1",
+      "stock_code": "450103000",
+      "stock_name": "ANGULO 1/4 X 3 X 3 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 44.47,
+      "component_kg": 133.41,
+      "theoretical_kg": 117.91
+    },
+    {
+      "ref": "TK08833",
+      "part_no": "A002939-01",
+      "product_name": "A002939-01 / ANGULO 3 X 3 X CAL 1/4 X 106.125",
+      "profile_desc": "ANGULO 3 X 3 X CAL 1/4",
+      "length_in": 106.125,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "KL1",
+      "stock_code": "450103000",
+      "stock_name": "ANGULO 1/4 X 3 X 3 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 44.47,
+      "component_kg": 133.41,
+      "theoretical_kg": 117.91
+    },
+    {
+      "ref": "TK08832",
+      "part_no": "A002937-02",
+      "product_name": "A002937-02 / CANAL 8 DE 17.11 KG/M X 108.125",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 108.125,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "KL1",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 296.85,
+      "theoretical_kg": 281.97
+    },
+    {
+      "ref": "TK08831",
+      "part_no": "A002937-01",
+      "product_name": "A002937-01 / CANAL 8 DE 17.11 KG/M X 108.125",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 108.125,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "KL1",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 296.85,
+      "theoretical_kg": 281.97
+    },
+    {
+      "ref": "TK08830",
+      "part_no": "CGT-A075M",
+      "product_name": "CGT-A075M / PTR 3 X 2 X CAL 3/16 X 78",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 78.0,
+      "qty": 5,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 127.2,
+      "theoretical_kg": 82.63
+    },
+    {
+      "ref": "TK08829",
+      "part_no": "CGT-A027.3",
+      "product_name": "CGT-A027.3 / PTR 3 X 1 1/2 X CAL 11 X 109.425",
+      "profile_desc": "PTR 3 X 1 1/2 X CAL 11",
+      "length_in": 109.425,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150206000",
+      "stock_name": "PTR 3 X 1 1/2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 29.94,
+      "component_kg": 63.36,
+      "theoretical_kg": 55.48
+    },
+    {
+      "ref": "TK08828",
+      "part_no": "CGT-A033.3",
+      "product_name": "CGT-A033.3 / PTR 3 X 2 X CAL 3/16 X 8",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 8.0,
+      "qty": 8,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 13.57,
+      "theoretical_kg": 13.56
+    },
+    {
+      "ref": "TK08827",
+      "part_no": "CGT-A077.3",
+      "product_name": "CGT-A077.3 / PTR 3 X 2 X CAL 3/16 X 8",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 8.0,
+      "qty": 8,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 13.57,
+      "theoretical_kg": 13.56
+    },
+    {
+      "ref": "TK08826",
+      "part_no": "CGT-A035.7",
+      "product_name": "CGT-A035.7 / PTR 3 X 2 X CAL 3/16 X 141.75",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 141.75,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 131.44,
+      "theoretical_kg": 120.13
+    },
+    {
+      "ref": "TK08825",
+      "part_no": "CGT-A035.6",
+      "product_name": "CGT-A035.6 / PTR 3 X 2 X CAL 3/16 X 141.75",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 141.75,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 131.44,
+      "theoretical_kg": 120.13
+    },
+    {
+      "ref": "TK08824",
+      "part_no": "CGT-A079.4",
+      "product_name": "CGT-A079.4 / PTR 2 X 5 X CAL 3/16 X 89.00",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 89.0,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 121.5,
+      "theoretical_kg": 109.78
+    },
+    {
+      "ref": "TK08823",
+      "part_no": "CGT-A039.4",
+      "product_name": "CGT-A039.4 / PTR 2 X 5 X CAL 3/16 X 89.00",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 89.0,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 121.5,
+      "theoretical_kg": 109.78
+    },
+    {
+      "ref": "TK08822",
+      "part_no": "CGT-A029.3",
+      "product_name": "CGT-A029.3 / PTR 2 X 2 X CAL 11 X 96",
+      "profile_desc": "PTR 2 X 2 X CAL 11",
+      "length_in": 96.0,
+      "qty": 36,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150204000",
+      "stock_name": "PTR 2 X 2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 26.28,
+      "component_kg": 473.04,
+      "theoretical_kg": 384.49
+    },
+    {
+      "ref": "TK08821",
+      "part_no": "CGT-A057.3",
+      "product_name": "CGT-A057.3 / PTR 3 X 2 X CAL 3/16 X 64.563",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 64.563,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 56.26,
+      "theoretical_kg": 54.71
+    },
+    {
+      "ref": "TK08820",
+      "part_no": "CGT-A030.3",
+      "product_name": "CGT-A030.3 / PTR 3 X 2 X CAL 3/16 X 96",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 96.0,
+      "qty": 16,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 407.04,
+      "theoretical_kg": 325.42
+    },
+    {
+      "ref": "TK08819",
+      "part_no": "CGT-J012.3",
+      "product_name": "CGT-J012.3 / PTR 2 X 5 X CAL 3/16 X 115.06",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 115.06,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 296.22,
+      "theoretical_kg": 141.92
+    },
+    {
+      "ref": "TK08818",
+      "part_no": "CGT-J013.3",
+      "product_name": "CGT-J013.3 / PTR 2 X 5 X CAL 3/16 X 115.06",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 115.06,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 296.22,
+      "theoretical_kg": 141.92
+    },
+    {
+      "ref": "TK08817",
+      "part_no": "CGT-B02.3",
+      "product_name": "CGT-B02.3 / PTR 1 1/2 X 1 1/2 X CAL 12 X 109.454",
+      "profile_desc": "PTR 1 1/2 X 1 1/2 X CAL 12",
+      "length_in": 109.454,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL4",
+      "stock_code": "150301000",
+      "stock_name": "PTR 1 1/2 X 1 1/2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 17.7,
+      "component_kg": 36.43,
+      "theoretical_kg": 32.81
+    },
+    {
+      "ref": "TK08816",
+      "part_no": "CGT-C065.3",
+      "product_name": "CGT-C065.3 / PTR 2 X 3 X CAL 3/16 X 92",
+      "profile_desc": "PTR 2 X 3 X CAL 3/16",
+      "length_in": 92.0,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL5",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 101.76,
+      "theoretical_kg": 77.96
+    },
+    {
+      "ref": "TK08815",
+      "part_no": "CGT-C003.3",
+      "product_name": "CGT-C003.3 / PTR 2 X 2 X CAL 12 X 49.813",
+      "profile_desc": "PTR 2 X 2 X CAL 12",
+      "length_in": 49.813,
+      "qty": 8,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL2",
+      "stock_code": "150304000",
+      "stock_name": "PTR 2 X 2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 24.6,
+      "component_kg": 49.2,
+      "theoretical_kg": 41.5
+    },
+    {
+      "ref": "TK08814",
+      "part_no": "CGT-C04.3",
+      "product_name": "CGT-C04.3 / PTR 1 1/4 X 1 1/4 CAL 12 X 49.813",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 49.813,
+      "qty": 8,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL2",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 29.04,
+      "theoretical_kg": 24.5
+    },
+    {
+      "ref": "TK08813",
+      "part_no": "CGT-K032.3",
+      "product_name": "CGT-K032.3 / PTR 2 X 2 X CAL 14 X 91.13",
+      "profile_desc": "PTR 2 X 2 X CAL 14",
+      "length_in": 91.13,
+      "qty": 3,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NS4",
+      "stock_code": "150402000",
+      "stock_name": "PTR 2 X 2 CAL 14 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 17.46,
+      "component_kg": 26.19,
+      "theoretical_kg": 20.21
+    },
+    {
+      "ref": "TK08812",
+      "part_no": "SP-14-00139-47.13",
+      "product_name": "SP-14-00139-47.13 / PTR 2 X 2 X CAL 3/16 X 47.125",
+      "profile_desc": "PTR 2 X 2 X CAL 3/16",
+      "length_in": 47.125,
+      "qty": 5,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "KL1",
+      "stock_code": "150602000",
+      "stock_name": "PTR 2 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 39.23,
+      "component_kg": 39.23,
+      "theoretical_kg": 38.49
+    },
+    {
+      "ref": "TK08811",
+      "part_no": "SP-14-00008-240",
+      "product_name": "SP-14-00008-240 / ANGULO 3 X 1/4 X 240",
+      "profile_desc": "ANGULO 3 X 1/4",
+      "length_in": 240.0,
+      "qty": 24,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "KL1",
+      "stock_code": "450103000",
+      "stock_name": "ANGULO 1/4 X 3 X 3 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 44.47,
+      "component_kg": 1067.28,
+      "theoretical_kg": 1066.58
+    },
+    {
+      "ref": "TK08810",
+      "part_no": "CGT-A029.2",
+      "product_name": "CGT-A029.2 / PTR 2 X 2 X CAL 11 X 74",
+      "profile_desc": "PTR 2 X 2 X CAL 11",
+      "length_in": 74.0,
+      "qty": 9,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150204000",
+      "stock_name": "PTR 2 X 2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 26.28,
+      "component_kg": 24.31,
+      "theoretical_kg": 74.09
+    },
+    {
+      "ref": "TK08809",
+      "part_no": "CGT-J012.2",
+      "product_name": "CGT-J012.2 / PTR 2 X 5 X CAL 3/16 X 89.125",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 89.125,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 30.42,
+      "theoretical_kg": 27.48
+    },
+    {
+      "ref": "TK08808",
+      "part_no": "CGT-J013.2",
+      "product_name": "CGT-J013.2 / PTR 2 X 5 X CAL 3/16 X 89.125",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 89.125,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 30.42,
+      "theoretical_kg": 27.48
+    },
+    {
+      "ref": "TK08807",
+      "part_no": "CGT-A039.3",
+      "product_name": "CGT-A039.3 / PTR 2 X 5 X CAL 3/16 X 57.625",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 57.625,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 13.49,
+      "theoretical_kg": 17.77
+    },
+    {
+      "ref": "TK08806",
+      "part_no": "CGT-A079.3",
+      "product_name": "CGT-A079.3 / PTR 2 X 5 X CAL 3/16 X 57.625",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 57.625,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 13.49,
+      "theoretical_kg": 17.77
+    },
+    {
+      "ref": "TK08805",
+      "part_no": "CGT-A035.5",
+      "product_name": "CGT-A035.5 / PTR 3 X 2 X CAL 3/16 X 184.313",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 184.313,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 50.88,
+      "theoretical_kg": 39.05
+    },
+    {
+      "ref": "TK08804",
+      "part_no": "CGT-A035.4",
+      "product_name": "CGT-A035.4 / PTR 3 X 2 X CAL 3/16 X 184.313",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 184.313,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 50.88,
+      "theoretical_kg": 39.05
+    },
+    {
+      "ref": "TK08803",
+      "part_no": "CGT-A030.2",
+      "product_name": "CGT-A030.2 / PTR 3 X 2 X CAL 3/16 X 74",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 74.0,
+      "qty": 3,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 35.75,
+      "theoretical_kg": 47.03
+    },
+    {
+      "ref": "TK08802",
+      "part_no": "CGT-A027.2",
+      "product_name": "CGT-A027.2 / PTR 3 X 1 1/2 X CAL 11 X 87.425",
+      "profile_desc": "PTR 3 X 1 1/2 X CAL 11",
+      "length_in": 87.425,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150206000",
+      "stock_name": "PTR 3 X 1 1/2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 29.94,
+      "component_kg": 12.66,
+      "theoretical_kg": 11.08
+    },
+    {
+      "ref": "TK08801",
+      "part_no": "CGT-C065.2",
+      "product_name": "CGT-C065.2 / PTR 2 X 3 X CAL 3/16 X 70",
+      "profile_desc": "PTR 2 X 3 X CAL 3/16",
+      "length_in": 70.0,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL5",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 20.71,
+      "theoretical_kg": 14.83
+    },
+    {
+      "ref": "TK08800",
+      "part_no": "CGT-C08.2",
+      "product_name": "CGT-C08.2 / PTR 1 1/4 X 1 1/4 CAL 12 X 137.438",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 137.438,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "NL2",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 8.99,
+      "theoretical_kg": 8.45
+    },
+    {
+      "ref": "TK08799",
+      "part_no": "CGT-C018.2",
+      "product_name": "CGT-C018.2 / PTR 2 X 2 X CAL 12 X 184.208",
+      "profile_desc": "PTR 2 X 2 X CAL 12",
+      "length_in": 184.208,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL2",
+      "stock_code": "150304000",
+      "stock_name": "PTR 2 X 2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 24.6,
+      "component_kg": 24.6,
+      "theoretical_kg": 19.18
+    },
+    {
+      "ref": "TK08798",
+      "part_no": "CGT-C04.2",
+      "product_name": "CGT-C04.2 / PTR 1 1/4 X 1 1/4 CAL 12 X 184.188",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 184.188,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL2",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 14.52,
+      "theoretical_kg": 11.32
+    },
+    {
+      "ref": "TK08797",
+      "part_no": "CGT-C003.2",
+      "product_name": "CGT-C003.2 / PTR 2 X 2 X CAL 12 X 184.208",
+      "profile_desc": "PTR 2 X 2 X CAL 12",
+      "length_in": 184.208,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL2",
+      "stock_code": "150304000",
+      "stock_name": "PTR 2 X 2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 24.6,
+      "component_kg": 24.6,
+      "theoretical_kg": 19.18
+    },
+    {
+      "ref": "TK08796",
+      "part_no": "SP-14-00141-6.5",
+      "product_name": "SP-14-00141-6.5 / PTR 2 1/2 X 2 1/2 CAL 3/16 X 6.5",
+      "profile_desc": "PTR 2 1/2 X 2 1/2 CAL 3/16",
+      "length_in": 6.5,
+      "qty": 14,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "KS13",
+      "stock_code": "150601000",
+      "stock_name": "PTR 2 1/2 X 2 1/2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 5.21,
+      "theoretical_kg": 19.28
+    },
+    {
+      "ref": "TK08795",
+      "part_no": "A001284-04",
+      "product_name": "A001284-04 / CANAL 8 DE 17.11 KG/M X 228.125",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 228.125,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "KL1",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 104.38,
+      "theoretical_kg": 99.15
+    },
+    {
+      "ref": "TK08794",
+      "part_no": "A001318-01",
+      "product_name": "A001318-01 / CANAL 8 DE 17.11 KG/M X 209.5",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 209.5,
+      "qty": 7,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "KL1",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 730.66,
+      "theoretical_kg": 637.39
+    },
+    {
+      "ref": "TK08793",
+      "part_no": "SP-14-00153-47.13",
+      "product_name": "SP-14-00153-47.13 / PTR 4 X 2 X CAL 3/16 X 47.125",
+      "profile_desc": "PTR 4 X 2 X CAL 3/16",
+      "length_in": 47.125,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "KL1",
+      "stock_code": "150617000",
+      "stock_name": "PTR 4 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 125.18,
+      "component_kg": 12.31,
+      "theoretical_kg": 12.28
+    },
+    {
+      "ref": "TK08792",
+      "part_no": "A001284-03",
+      "product_name": "A001284-03 / CANAL 8 DE 17.11 KG/M X 228.125",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 228.125,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "KL1",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 104.38,
+      "theoretical_kg": 99.15
+    },
+    {
+      "ref": "TK08791",
+      "part_no": "SP-14-00100-16.94",
+      "product_name": "SP-14-00100-16.94 / CANAL 4 DE 8.04 KG/M X 16.9375",
+      "profile_desc": "CANAL 4 DE 8.04 KG/M",
+      "length_in": 16.9375,
+      "qty": 12,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "KL1",
+      "stock_code": "200201000",
+      "stock_name": "CANAL 4 X 8.04 KG/M X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 49.05,
+      "component_kg": 42.05,
+      "theoretical_kg": 41.51
+    },
+    {
+      "ref": "TK08790",
+      "part_no": "SP-14-00139-39.5",
+      "product_name": "SP-14-00139-39.5 / PTR 2 X 2 X CAL 3/16 X 39.5",
+      "profile_desc": "PTR 2 X 2 X CAL 3/16",
+      "length_in": 39.5,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "KL1",
+      "stock_code": "150602000",
+      "stock_name": "PTR 2 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 39.23,
+      "component_kg": 6.56,
+      "theoretical_kg": 6.45
+    },
+    {
+      "ref": "TK08789",
+      "part_no": "SP-14-00153-240",
+      "product_name": "SP-14-00153-240 / PTR 4 X 2 X CAL 3/16 X 240",
+      "profile_desc": "PTR 4 X 2 X CAL 3/16",
+      "length_in": 240.0,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "KL1",
+      "stock_code": "150617000",
+      "stock_name": "PTR 4 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 125.18,
+      "component_kg": 250.36,
+      "theoretical_kg": 250.2
+    },
+    {
+      "ref": "TK08788",
+      "part_no": "A001960",
+      "product_name": "A001960 / PTR 3 X 3 X CAL 3/16 X 70.875",
+      "profile_desc": "PTR 3 X 3 X CAL 3/16",
+      "length_in": 70.875,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "KS7",
+      "stock_code": "150605000",
+      "stock_name": "PTR 3 X 3 CAL 3/16 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 62.47,
+      "component_kg": 124.94,
+      "theoretical_kg": 110.62
+    },
+    {
+      "ref": "TK08787",
+      "part_no": "A001291",
+      "product_name": "A001291 / CANAL 8 DE 17.11 KG/M X 240",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 240.0,
+      "qty": 14,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "KL1",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 1461.32,
+      "theoretical_kg": 1460.36
+    },
+    {
+      "ref": "TK08786",
+      "part_no": "A001318-02",
+      "product_name": "A001318-02 / CANAL 8 DE 17.11 KG/M X 240",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 240.0,
+      "qty": 5,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "KL1",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 521.9,
+      "theoretical_kg": 521.56
+    },
+    {
+      "ref": "TK08785",
+      "part_no": "CGT-A02",
+      "product_name": "CGT-A02 / REDONDO 1018 DIA 1/2 X 8",
+      "profile_desc": "REDONDO 1018 DIA 1/2",
+      "length_in": 8.0,
+      "qty": 24,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "NL5",
+      "stock_code": "300107000",
+      "stock_name": "REDONDO 1018 DIA 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 6.04,
+      "component_kg": 18.12,
+      "theoretical_kg": 4.83
+    },
+    {
+      "ref": "TK08784",
+      "part_no": "A001642",
+      "product_name": "A001642 / PTR 4 X 2 X CAL 3/16 X 259",
+      "profile_desc": "PTR 4 X 2 X CAL 3/16",
+      "length_in": 259.0,
+      "qty": 2,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "KL1",
+      "stock_code": "150617000",
+      "stock_name": "PTR 4 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 125.18,
+      "component_kg": 135.27,
+      "theoretical_kg": 135.0
+    },
+    {
+      "ref": "TK08783",
+      "part_no": "CGT-A033.2",
+      "product_name": "CGT-A033.2 / PTR 3 X 2 X CAL 3/16 X 5",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 5.0,
+      "qty": 2,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 2.12,
+      "theoretical_kg": 2.12
+    },
+    {
+      "ref": "TK08782",
+      "part_no": "CGT-A077.2",
+      "product_name": "CGT-A077.2 / PTR 3 X 2 X CAL 3/16 X 5",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 5.0,
+      "qty": 2,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 2.12,
+      "theoretical_kg": 2.12
+    },
+    {
+      "ref": "TK08781",
+      "part_no": "CGT-A037.2",
+      "product_name": "CGT-A037.2 / PTR 2 X 2 X CAL 3/16 X 76",
+      "profile_desc": "PTR 2 X 2 X CAL 3/16",
+      "length_in": 76.0,
+      "qty": 18,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150602000",
+      "stock_name": "PTR 2 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 39.23,
+      "component_kg": 293.69,
+      "theoretical_kg": 223.46
+    },
+    {
+      "ref": "TK08780",
+      "part_no": "CGT-A036.2",
+      "product_name": "CGT-A036.2 / PTR 3 X 2 X CAL 3/16 X 76",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 76.0,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 73.43,
+      "theoretical_kg": 96.61
+    },
+    {
+      "ref": "TK08779",
+      "part_no": "CGT-C17.2",
+      "product_name": "CGT-C17.2 / PTR 2 X 2 X CAL 12 X 51.688",
+      "profile_desc": "PTR 2 X 2 X CAL 12",
+      "length_in": 51.688,
+      "qty": 30,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL2",
+      "stock_code": "150304000",
+      "stock_name": "PTR 2 X 2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 24.6,
+      "component_kg": 169.35,
+      "theoretical_kg": 161.48
+    },
+    {
+      "ref": "TK08778",
+      "part_no": "CGT-E15",
+      "product_name": "CGT-E15 / TUBO 3/4 CED 40 X 74.50",
+      "profile_desc": "TUBO 3/4 CED 40",
+      "length_in": 74.5,
+      "qty": 1,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "NS3",
+      "stock_code": "250305000",
+      "stock_name": "TUBO 3/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.78,
+      "component_kg": 3.26,
+      "theoretical_kg": 3.08
+    },
+    {
+      "ref": "TK08777",
+      "part_no": "DM-E05",
+      "product_name": "DM-E05 / TUBO 1 CED 30 X 0.625",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 0.625,
+      "qty": 4,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": null,
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 0.1,
+      "theoretical_kg": 0.1
+    },
+    {
+      "ref": "TK08776",
+      "part_no": "CGT-B02",
+      "product_name": "CGT-B02 / PTR 1 1/2 X 1 1/2 X CAL 12 X 103.454",
+      "profile_desc": "PTR 1 1/2 X 1 1/2 X CAL 12",
+      "length_in": 103.454,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL4",
+      "stock_code": "150301000",
+      "stock_name": "PTR 1 1/2 X 1 1/2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 17.7,
+      "component_kg": 8.85,
+      "theoretical_kg": 7.75
+    },
+    {
+      "ref": "TK08775",
+      "part_no": "CGT-R11",
+      "product_name": "CGT-R11 / REDONDO 1/4 DIA X 4.119",
+      "profile_desc": "REDONDO 1/4 DIA",
+      "length_in": 4.119,
+      "qty": 24,
+      "operations": [
+        "PENDULO",
+        "DOBLADORA BARRAS"
+      ],
+      "machine": "PENDULO",
+      "op2": [
+        "DOBLADORA BARRAS"
+      ],
+      "cda": "NL3",
+      "stock_code": "350103000",
+      "stock_name": "REDONDO A36 DIA 1/4 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 3.02,
+      "component_kg": 1.26,
+      "theoretical_kg": 1.24
+    },
+    {
+      "ref": "TK08774",
+      "part_no": "CGT-K027",
+      "product_name": "CGT-K027 / TUBO 3/4 CED 40 X 3.625",
+      "profile_desc": "TUBO 3/4 CED 40",
+      "length_in": 3.625,
+      "qty": 22,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "NS3",
+      "stock_code": "250305000",
+      "stock_name": "TUBO 3/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.78,
+      "component_kg": 3.32,
+      "theoretical_kg": 3.3
+    },
+    {
+      "ref": "TK08773",
+      "part_no": "CGT-K028",
+      "product_name": "CGT-K028 / TUBO 3/4 CED 40 X 10",
+      "profile_desc": "TUBO 3/4 CED 40",
+      "length_in": 10.0,
+      "qty": 4,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "NS3",
+      "stock_code": "250305000",
+      "stock_name": "TUBO 3/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.78,
+      "component_kg": 1.71,
+      "theoretical_kg": 1.66
+    },
+    {
+      "ref": "TK08772",
+      "part_no": "CGT-K016",
+      "product_name": "CGT-K016 / TUBO 3/4 CED 40 X 4.5",
+      "profile_desc": "TUBO 3/4 CED 40",
+      "length_in": 4.5,
+      "qty": 16,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "NS3",
+      "stock_code": "250305000",
+      "stock_name": "TUBO 3/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.78,
+      "component_kg": 3.01,
+      "theoretical_kg": 2.98
+    },
+    {
+      "ref": "TK08771",
+      "part_no": "CGT-K032",
+      "product_name": "CGT-K032 / PTR 2 X 2 X CAL 14 X 85.13",
+      "profile_desc": "PTR 2 X 2 X CAL 14",
+      "length_in": 85.13,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NS4",
+      "stock_code": "150402000",
+      "stock_name": "PTR 2 X 2 CAL 14 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 17.46,
+      "component_kg": 8.73,
+      "theoretical_kg": 6.29
+    },
+    {
+      "ref": "TK08770",
+      "part_no": "CGT-K024",
+      "product_name": "CGT-K024 / PTR 1 X 2 X CAL 14 X 68.62",
+      "profile_desc": "PTR 1 X 2 X CAL 14",
+      "length_in": 68.62,
+      "qty": 28,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NS4",
+      "stock_code": "150403000",
+      "stock_name": "PTR 2 X 1 CAL 14 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 12.9,
+      "component_kg": 120.4,
+      "theoretical_kg": 104.93
+    },
+    {
+      "ref": "TK08769",
+      "part_no": "CGT-H02.1",
+      "product_name": "CGT-H02.1 / PTR 1 1/4 X 1 1/4 CAL 12 X 68.75",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 68.75,
+      "qty": 12,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "NS2",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 58.08,
+      "theoretical_kg": 50.71
+    },
+    {
+      "ref": "TK08768",
+      "part_no": "CGT-H01.1",
+      "product_name": "CGT-H01.1 / PTR 1 1/4 X 1 1/4 CAL 12 X 31.375",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 31.375,
+      "qty": 12,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "NS2",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 24.9,
+      "theoretical_kg": 23.14
+    },
+    {
+      "ref": "TK08767",
+      "part_no": "CGT-D05",
+      "product_name": "CGT-D05 / TUBO 1/2 CED 30  X 26",
+      "profile_desc": "TUBO 1/2 CED 30",
+      "length_in": 26.0,
+      "qty": 14,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "NS1",
+      "stock_code": "250202000",
+      "stock_name": "TUBO 1/2 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 5.7,
+      "component_kg": 8.87,
+      "theoretical_kg": 8.78
+    },
+    {
+      "ref": "TK08766",
+      "part_no": "CGT-D016",
+      "product_name": "CGT-D016 / TUBO 1/2 CED 30  X 13",
+      "profile_desc": "TUBO 1/2 CED 30",
+      "length_in": 13.0,
+      "qty": 14,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "NS1",
+      "stock_code": "250202000",
+      "stock_name": "TUBO 1/2 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 5.7,
+      "component_kg": 4.44,
+      "theoretical_kg": 4.39
+    },
+    {
+      "ref": "TK08765",
+      "part_no": "CGT-D015",
+      "product_name": "CGT-D015 / TUBO 1/2 CED 30  X 6",
+      "profile_desc": "TUBO 1/2 CED 30",
+      "length_in": 6.0,
+      "qty": 10,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "NS1",
+      "stock_code": "250202000",
+      "stock_name": "TUBO 1/2 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 5.7,
+      "component_kg": 1.47,
+      "theoretical_kg": 1.45
+    },
+    {
+      "ref": "TK08764",
+      "part_no": "CGT-C099",
+      "product_name": "CGT-C099 / PTR 2 X 2 X CAL 14 X 32.094",
+      "profile_desc": "PTR 2 X 2 X CAL 14",
+      "length_in": 32.094,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL2",
+      "stock_code": "150402000",
+      "stock_name": "PTR 2 X 2 CAL 14 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 17.46,
+      "component_kg": 14.97,
+      "theoretical_kg": 14.23
+    },
+    {
+      "ref": "TK08763",
+      "part_no": "CGT-C071",
+      "product_name": "CGT-C071 / PTR 2 X 2 X CAL 12 X 70.375",
+      "profile_desc": "PTR 2 X 2 X CAL 12",
+      "length_in": 70.375,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL2",
+      "stock_code": "150304000",
+      "stock_name": "PTR 2 X 2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 24.6,
+      "component_kg": 49.2,
+      "theoretical_kg": 43.97
+    },
+    {
+      "ref": "TK08762",
+      "part_no": "CGT-C018.1",
+      "product_name": "CGT-C018.1 / PTR 2 X 2 X CAL 12 X 230.40",
+      "profile_desc": "PTR 2 X 2 X CAL 12",
+      "length_in": 230.4,
+      "qty": 5,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL2",
+      "stock_code": "150304000",
+      "stock_name": "PTR 2 X 2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 24.6,
+      "component_kg": 123.0,
+      "theoretical_kg": 119.97
+    },
+    {
+      "ref": "TK08761",
+      "part_no": "CGT-C08",
+      "product_name": "CGT-C08 / PTR 1 1/4 X 1 1/4 CAL 12 X 183.625",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 183.625,
+      "qty": 5,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "NL2",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 60.02,
+      "theoretical_kg": 56.44
+    },
+    {
+      "ref": "TK08760",
+      "part_no": "CGT-C30",
+      "product_name": "CGT-C30 / PTR 2 X 2 X CAL 12 X 74",
+      "profile_desc": "PTR 2 X 2 X CAL 12",
+      "length_in": 74.0,
+      "qty": 10,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL2",
+      "stock_code": "150304000",
+      "stock_name": "PTR 2 X 2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 24.6,
+      "component_kg": 82.0,
+      "theoretical_kg": 77.06
+    },
+    {
+      "ref": "TK08759",
+      "part_no": "CGT-C02",
+      "product_name": "CGT-C02 / PTR 2 X 2 X CAL 12 X 70.375",
+      "profile_desc": "PTR 2 X 2 X CAL 12",
+      "length_in": 70.375,
+      "qty": 116,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL2",
+      "stock_code": "150304000",
+      "stock_name": "PTR 2 X 2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 24.6,
+      "component_kg": 951.2,
+      "theoretical_kg": 850.15
+    },
+    {
+      "ref": "TK08758",
+      "part_no": "CGT-C003.1",
+      "product_name": "CGT-C003.1 / PTR 2 X 2 X CAL 12 X 230.40",
+      "profile_desc": "PTR 2 X 2 X CAL 12",
+      "length_in": 230.4,
+      "qty": 5,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL2",
+      "stock_code": "150304000",
+      "stock_name": "PTR 2 X 2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 24.6,
+      "component_kg": 123.0,
+      "theoretical_kg": 119.97
+    },
+    {
+      "ref": "TK08757",
+      "part_no": "CGT-C04",
+      "product_name": "CGT-C04 / PTR 1 1/4 X 1 1/4 CAL 12 X 230.375",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 230.375,
+      "qty": 5,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL2",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 72.6,
+      "theoretical_kg": 70.8
+    },
+    {
+      "ref": "TK08756",
+      "part_no": "CGT-C065",
+      "product_name": "CGT-C065 / PTR 2 X 3 X CAL 3/16 X 86",
+      "profile_desc": "PTR 2 X 3 X CAL 3/16",
+      "length_in": 86.0,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL5",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 25.44,
+      "theoretical_kg": 18.22
+    },
+    {
+      "ref": "TK08755",
+      "part_no": "CGT-B011",
+      "product_name": "CGT-B011 / PTR 1 1/4 X 1 1/4 CAL 12 X 41",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 41.0,
+      "qty": 12,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL4",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 34.85,
+      "theoretical_kg": 30.24
+    },
+    {
+      "ref": "TK08754",
+      "part_no": "CGT-B01",
+      "product_name": "CGT-B01 / PTR 1 1/4 X 1 1/4 CAL 12 X 70 7/8",
+      "profile_desc": "PTR 1 1/4 X 1 1/4 CAL 12",
+      "length_in": 70.875,
+      "qty": 28,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL4",
+      "stock_code": "150302000",
+      "stock_name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 14.52,
+      "component_kg": 135.52,
+      "theoretical_kg": 121.98
+    },
+    {
+      "ref": "TK08753",
+      "part_no": "CGT-J04",
+      "product_name": "CGT-J04 / PTR 2 X 5 X CAL 3/16 X 16.56",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 16.56,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 33.92,
+      "theoretical_kg": 30.64
+    },
+    {
+      "ref": "TK08752",
+      "part_no": "CGT-J014",
+      "product_name": "CGT-J014 / PTR 2 X 5 X CAL 3/16 X 74.8125",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 74.8125,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 502.13,
+      "theoretical_kg": 92.28
+    },
+    {
+      "ref": "TK08751",
+      "part_no": "CGT-J013",
+      "product_name": "CGT-J013 / PTR 2 X 5 X CAL 3/16 X 108",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 108.0,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 36.86,
+      "theoretical_kg": 33.3
+    },
+    {
+      "ref": "TK08750",
+      "part_no": "CGT-J012",
+      "product_name": "CGT-J012 / PTR 2 X 5 X CAL 3/16 X 108",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 108.0,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 36.86,
+      "theoretical_kg": 33.3
+    },
+    {
+      "ref": "TK08749",
+      "part_no": "CGT-A075",
+      "product_name": "CGT-A075 / PTR 3 X 2 X CAL 3/16 X 78",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 78.0,
+      "qty": 5,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 127.2,
+      "theoretical_kg": 82.63
+    },
+    {
+      "ref": "TK08748",
+      "part_no": "CGT-A057.1",
+      "product_name": "CGT-A057.1 / PTR 3 X 2 X CAL 3/16 X 46.711",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 46.711,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 10.18,
+      "theoretical_kg": 9.9
+    },
+    {
+      "ref": "TK08747",
+      "part_no": "CGT-A035.1",
+      "product_name": "CGT-A035.1 / PTR 3 X 2 X CAL 3/16 X 109.75",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 109.75,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 25.44,
+      "theoretical_kg": 23.25
+    },
+    {
+      "ref": "TK08746",
+      "part_no": "CGT-A035",
+      "product_name": "CGT-A035 / PTR 3 X 2 X CAL 3/16 X 109.75",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 109.75,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 25.44,
+      "theoretical_kg": 23.25
+    },
+    {
+      "ref": "TK08745",
+      "part_no": "CGT-A030",
+      "product_name": "CGT-A030 / PTR 3 X 2 X CAL 3/16 X 90",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 90.0,
+      "qty": 2,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 28.99,
+      "theoretical_kg": 38.13
+    },
+    {
+      "ref": "TK08744",
+      "part_no": "CGT-A079",
+      "product_name": "CGT-A079 / PTR 2 X 5 X CAL 3/16 X 63.31",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 63.31,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 21.61,
+      "theoretical_kg": 19.52
+    },
+    {
+      "ref": "TK08743",
+      "part_no": "CGT-A039",
+      "product_name": "CGT-A039 / PTR 2 X 5 X CAL 3/16 X 63.31",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 63.31,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 21.61,
+      "theoretical_kg": 19.52
+    },
+    {
+      "ref": "TK08742",
+      "part_no": "CGT-A029",
+      "product_name": "CGT-A029 / PTR 2 X 2 X CAL 11 X 90",
+      "profile_desc": "PTR 2 X 2 X CAL 11",
+      "length_in": 90.0,
+      "qty": 8,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "NL3",
+      "stock_code": "150204000",
+      "stock_name": "PTR 2 X 2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 26.28,
+      "component_kg": 26.28,
+      "theoretical_kg": 80.1
+    },
+    {
+      "ref": "TK08741",
+      "part_no": "CGT-A027.1",
+      "product_name": "CGT-A027.1 / PTR 3 X 1 1/2 X CAL 11 X 103.454",
+      "profile_desc": "PTR 3 X 1 1/2 X CAL 11",
+      "length_in": 103.454,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "NL3",
+      "stock_code": "150206000",
+      "stock_name": "PTR 3 X 1 1/2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 29.94,
+      "component_kg": 14.97,
+      "theoretical_kg": 13.11
+    },
+    {
+      "ref": "TK08740",
+      "part_no": "COT-A055",
+      "product_name": "COT-A055 / TUBO 1/2 CED 30  X 2",
+      "profile_desc": "TUBO 1/2 CED 30",
+      "length_in": 2.0,
+      "qty": 22,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "KL3",
+      "stock_code": "250202000",
+      "stock_name": "TUBO 1/2 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 5.7,
+      "component_kg": 1.07,
+      "theoretical_kg": 1.06
+    },
+    {
+      "ref": "TK08739",
+      "part_no": "DL-A57",
+      "product_name": "DL-A57 / TUBO 3/4 CED 30 X 59 1/2",
+      "profile_desc": "TUBO 3/4 CED 30",
+      "length_in": 59.5,
+      "qty": 12,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JL3",
+      "stock_code": "250204000",
+      "stock_name": "TUBO 3/4 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.78,
+      "component_kg": 21.24,
+      "theoretical_kg": 20.49
+    },
+    {
+      "ref": "TK08738",
+      "part_no": "GN-L08",
+      "product_name": "GN-L08 / TUBO 3/4 CED 40 X 0.938",
+      "profile_desc": "TUBO 3/4 CED 40",
+      "length_in": 0.938,
+      "qty": 72,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS7",
+      "stock_code": "250204000",
+      "stock_name": "TUBO 3/4 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.78,
+      "component_kg": 2.16,
+      "theoretical_kg": 1.94
+    },
+    {
+      "ref": "TK08737",
+      "part_no": "GN-L03",
+      "product_name": "GN-L03 / VARILLA NEGRA 3/4 X 2.75",
+      "profile_desc": "VARILLA NEGRA 3/4",
+      "length_in": 2.75,
+      "qty": 36,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS7",
+      "stock_code": "350105000",
+      "stock_name": "REDONDO A36 DIA 3/4 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 13.67,
+      "component_kg": 13.68,
+      "theoretical_kg": 5.64
+    },
+    {
+      "ref": "TK08736",
+      "part_no": "GN-G09.1",
+      "product_name": "GN-G09.1 / TUBO 1 1/4 CED 40 X 42.5",
+      "profile_desc": "TUBO 1 1/4 CED 40",
+      "length_in": 42.5,
+      "qty": 22,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS7",
+      "stock_code": "250302000",
+      "stock_name": "TUBO 1 1/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 19.56,
+      "component_kg": 83.82,
+      "theoretical_kg": 77.42
+    },
+    {
+      "ref": "TK08735",
+      "part_no": "GN-F23.1",
+      "product_name": "GN-F23.1 / CANAL 3 DE 5.20 KG/M X 65.813",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 65.813,
+      "qty": 16,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS15",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 166.56,
+      "theoretical_kg": 139.08
+    },
+    {
+      "ref": "TK08734",
+      "part_no": "GN-F23",
+      "product_name": "GN-F23 / CANAL 3 DE 5.20 KG/M X 45.5",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 45.5,
+      "qty": 13,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS15",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 93.99,
+      "theoretical_kg": 78.13
+    },
+    {
+      "ref": "TK08733",
+      "part_no": "GN-F22M",
+      "product_name": "GN-F22M / CANAL 3 DE 5.20 KG/M X 49.75",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 49.75,
+      "qty": 16,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS15",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 125.92,
+      "theoretical_kg": 105.14
+    },
+    {
+      "ref": "TK08732",
+      "part_no": "GN-F22",
+      "product_name": "GN-F22 / CANAL 3 DE 5.20 KG/M X 49.75",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 49.75,
+      "qty": 29,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS15",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 226.2,
+      "theoretical_kg": 190.56
+    },
+    {
+      "ref": "TK08731",
+      "part_no": "GN-F20",
+      "product_name": "GN-F20 / SOLERA 2 X 3/8 X 21.75",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 21.75,
+      "qty": 50,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "XS15",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 106.5,
+      "theoretical_kg": 104.69
+    },
+    {
+      "ref": "TK08730",
+      "part_no": "GN-F15",
+      "product_name": "GN-F15 / SOLERA 2 X 3/8 X 21",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 21.0,
+      "qty": 58,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "XS15",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 119.48,
+      "theoretical_kg": 117.26
+    },
+    {
+      "ref": "TK08729",
+      "part_no": "GN-F08.1",
+      "product_name": "GN-F08.1 / TUBO 1 1/4 CED 40 X 1",
+      "profile_desc": "TUBO 1 1/4 CED 40",
+      "length_in": 1.0,
+      "qty": 102,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "FS3, XS15, XS7, XS8",
+      "stock_code": "250302000",
+      "stock_name": "TUBO 1 1/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 19.56,
+      "component_kg": 9.18,
+      "theoretical_kg": 8.45
+    },
+    {
+      "ref": "TK08728",
+      "part_no": "GN-F05M",
+      "product_name": "GN-F05M / PTR 2 X 6 X CAL 11 X 53.938",
+      "profile_desc": "PTR 2 X 6 X CAL 11",
+      "length_in": 53.938,
+      "qty": 26,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "XS15",
+      "stock_code": "150212000",
+      "stock_name": "PTR 6 X 2 CAL 11 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 112.36,
+      "component_kg": 334.62,
+      "theoretical_kg": 328.06
+    },
+    {
+      "ref": "TK08727",
+      "part_no": "GN-F05",
+      "product_name": "GN-F05 / PTR 2 X 6 X CAL 11 X 53.938",
+      "profile_desc": "PTR 2 X 6 X CAL 11",
+      "length_in": 53.938,
+      "qty": 26,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "XS15",
+      "stock_code": "150212000",
+      "stock_name": "PTR 6 X 2 CAL 11 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 112.36,
+      "component_kg": 365.17,
+      "theoretical_kg": 328.06
+    },
+    {
+      "ref": "TK08726",
+      "part_no": "GN-D03",
+      "product_name": "GN-D03 / TUBO 1 CED 40 X 6",
+      "profile_desc": "TUBO 1 CED 40",
+      "length_in": 6.0,
+      "qty": 15,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS9",
+      "stock_code": "250303000",
+      "stock_name": "TUBO 1 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 15.0,
+      "component_kg": 5.85,
+      "theoretical_kg": 5.71
+    },
+    {
+      "ref": "TK08725",
+      "part_no": "GN-C02",
+      "product_name": "GN-C02 / CANAL 3 DE 5.20 KG/M X 13",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 13.0,
+      "qty": 432,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS16",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 872.64,
+      "theoretical_kg": 741.76
+    },
+    {
+      "ref": "TK08724",
+      "part_no": "GN-C01",
+      "product_name": "GN-C01 / CANAL 3 DE 5.20 KG/M X 96",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 96.0,
+      "qty": 36,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS16",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 540.0,
+      "theoretical_kg": 456.47
+    },
+    {
+      "ref": "TK08723",
+      "part_no": "GN-BD04.3",
+      "product_name": "GN-BD04.3 / CANAL 6 DE 12.20 KG/M X 65.813",
+      "profile_desc": "CANAL 6 DE 12.20 KG/M",
+      "length_in": 65.813,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "200401000",
+      "stock_name": "CANAL 6 X 12.20 KG/M X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 74.42,
+      "component_kg": 341.46,
+      "theoretical_kg": 122.36
+    },
+    {
+      "ref": "TK08722",
+      "part_no": "GN-BD04.2",
+      "product_name": "GN-BD04.2 / CANAL 6 DE 12.20 KG/M X 45.5",
+      "profile_desc": "CANAL 6 DE 12.20 KG/M",
+      "length_in": 45.5,
+      "qty": 8,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "200401000",
+      "stock_name": "CANAL 6 X 12.20 KG/M X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 74.42,
+      "component_kg": 133.04,
+      "theoretical_kg": 112.8
+    },
+    {
+      "ref": "TK08721",
+      "part_no": "GN-BD04",
+      "product_name": "GN-BD04 / CANAL 3 DE 5.20 KG/M X 65.813",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 65.813,
+      "qty": 22,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 227.48,
+      "theoretical_kg": 191.24
+    },
+    {
+      "ref": "TK08720",
+      "part_no": "GN-BD03.4",
+      "product_name": "GN-BD03.4 / SOLERA 2 X 3/8 X 22.125",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 22.125,
+      "qty": 8,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 19.52,
+      "theoretical_kg": 17.04
+    },
+    {
+      "ref": "TK08719",
+      "part_no": "GN-BD03.2",
+      "product_name": "GN-BD03.2 / SOLERA 2 X 3/8 X 105.25",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 105.25,
+      "qty": 10,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 105.6,
+      "theoretical_kg": 101.32
+    },
+    {
+      "ref": "TK08718",
+      "part_no": "GN-BD03",
+      "product_name": "GN-BD03 / SOLERA 2 X 3/8 X 201.297",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 201.297,
+      "qty": 10,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL1, HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 212.7,
+      "theoretical_kg": 193.79
+    },
+    {
+      "ref": "TK08717",
+      "part_no": "GN-B93",
+      "product_name": "GN-B93 / SOLERA 4 X 1 X 79",
+      "profile_desc": "SOLERA 4 X 1",
+      "length_in": 79.0,
+      "qty": 11,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL1",
+      "stock_code": "450501000",
+      "stock_name": "SOLERA 1 X 4 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 123.65,
+      "component_kg": 464.42,
+      "theoretical_kg": 447.42
+    },
+    {
+      "ref": "TK08716",
+      "part_no": "GN-B91",
+      "product_name": "GN-B91 / TUBO 1 CED 30 X 9.5",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 9.5,
+      "qty": 9,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "LL2, XS12",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 3.33,
+      "theoretical_kg": 3.26
+    },
+    {
+      "ref": "TK08715",
+      "part_no": "GN-B90",
+      "product_name": "GN-B90 / TUBO 1 CED 30 X 24",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 24.0,
+      "qty": 8,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS12",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 7.36,
+      "theoretical_kg": 7.32
+    },
+    {
+      "ref": "TK08714",
+      "part_no": "GN-B89",
+      "product_name": "GN-B89 / TUBO 1 CED 30 X 5",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 5.0,
+      "qty": 9,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS12",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 1.8,
+      "theoretical_kg": 1.71
+    },
+    {
+      "ref": "TK08713",
+      "part_no": "GN-B88",
+      "product_name": "GN-B88 / TUBO 1 CED 30 X 7",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 7.0,
+      "qty": 9,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS12",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 2.43,
+      "theoretical_kg": 2.4
+    },
+    {
+      "ref": "TK08712",
+      "part_no": "GN-B79",
+      "product_name": "GN-B79 / TUBO 1 1/4 CED 40 X 2",
+      "profile_desc": "TUBO 1 1/4 CED 40",
+      "length_in": 2.0,
+      "qty": 8,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS14",
+      "stock_code": "250302000",
+      "stock_name": "TUBO 1 1/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 19.56,
+      "component_kg": 1.44,
+      "theoretical_kg": 1.32
+    },
+    {
+      "ref": "TK08711",
+      "part_no": "GN-B73",
+      "product_name": "GN-B73 / PTR 2 X 4 X CAL 3/16 X 70.25",
+      "profile_desc": "PTR 2 X 4 X CAL 3/16",
+      "length_in": 70.25,
+      "qty": 24,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "GL2, HL1",
+      "stock_code": "150606000",
+      "stock_name": "PTR 4 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 62.59,
+      "component_kg": 515.28,
+      "theoretical_kg": 439.41
+    },
+    {
+      "ref": "TK08710",
+      "part_no": "GN-B57.1",
+      "product_name": "GN-B57.1 / TUBO 3/4 CED 30 X 6.875",
+      "profile_desc": "TUBO 3/4 CED 30",
+      "length_in": 6.875,
+      "qty": 15,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "250204000",
+      "stock_name": "TUBO 3/4 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.78,
+      "component_kg": 3.0,
+      "theoretical_kg": 2.96
+    },
+    {
+      "ref": "TK08709",
+      "part_no": "GN-B57",
+      "product_name": "GN-B57 / TUBO 1 CED 30 X 17.625",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 17.625,
+      "qty": 6,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "HL2, KL3",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 4.02,
+      "theoretical_kg": 4.03
+    },
+    {
+      "ref": "TK08708",
+      "part_no": "GN-B56.1",
+      "product_name": "GN-B56.1 / TUBO 3/4 CED 30 X 59.5",
+      "profile_desc": "TUBO 3/4 CED 30",
+      "length_in": 59.5,
+      "qty": 14,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "250204000",
+      "stock_name": "TUBO 3/4 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.78,
+      "component_kg": 24.08,
+      "theoretical_kg": 23.91
+    },
+    {
+      "ref": "TK08707",
+      "part_no": "GN-B56",
+      "product_name": "GN-B56 / TUBO 1 CED 30 X 39",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 39.0,
+      "qty": 5,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 7.45,
+      "theoretical_kg": 7.43
+    },
+    {
+      "ref": "TK08706",
+      "part_no": "GN-B45.1",
+      "product_name": "GN-B45.1 / TUBO 8 X 3/16 X 65.625",
+      "profile_desc": "TUBO 8 X 3/16",
+      "length_in": 65.625,
+      "qty": 40,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "250101000",
+      "stock_name": "TUBO 8 X 3/16 X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 307.92,
+      "component_kg": 1894.8,
+      "theoretical_kg": 1682.83
+    },
+    {
+      "ref": "TK08705",
+      "part_no": "GN-B45",
+      "product_name": "GN-B45 / TUBO 8 X 3/16 X 45.38",
+      "profile_desc": "TUBO 8 X 3/16",
+      "length_in": 45.38,
+      "qty": 18,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "250101000",
+      "stock_name": "TUBO 8 X 3/16 X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 307.92,
+      "component_kg": 577.26,
+      "theoretical_kg": 523.66
+    },
+    {
+      "ref": "TK08704",
+      "part_no": "GN-B33",
+      "product_name": "GN-B33 / ANGULO 3 X 3/16 X 4.25",
+      "profile_desc": "ANGULO 3 X 3/16",
+      "length_in": 4.25,
+      "qty": 18,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "HL3",
+      "stock_code": "450304000",
+      "stock_name": "ANGULO 3/16 X 3 X 3 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 33.6,
+      "component_kg": 16.74,
+      "theoretical_kg": 10.7
+    },
+    {
+      "ref": "TK08703",
+      "part_no": "GN-B32.3",
+      "product_name": "GN-B32.3 / CANAL 4 DE 8.04 KG/M X 49",
+      "profile_desc": "CANAL 4 DE 8.04 KG/M",
+      "length_in": 49.0,
+      "qty": 10,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "200201000",
+      "stock_name": "CANAL 4 X 8.04 KG/M X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 49.05,
+      "component_kg": 102.5,
+      "theoretical_kg": 100.08
+    },
+    {
+      "ref": "TK08702",
+      "part_no": "GN-B32.1",
+      "product_name": "GN-B32.1 / CANAL 3 DE 5.20 KG/M X 68.5",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 68.5,
+      "qty": 30,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 320.7,
+      "theoretical_kg": 271.42
+    },
+    {
+      "ref": "TK08701",
+      "part_no": "GN-B32",
+      "product_name": "GN-B32 / CANAL 4 DE 8.04 KG/M X 41.375",
+      "profile_desc": "CANAL 4 DE 8.04 KG/M",
+      "length_in": 41.375,
+      "qty": 2,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "HL2",
+      "stock_code": "200201000",
+      "stock_name": "CANAL 4 X 8.04 KG/M X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 49.05,
+      "component_kg": 32.7,
+      "theoretical_kg": 16.9
+    },
+    {
+      "ref": "TK08700",
+      "part_no": "GN-B30.7",
+      "product_name": "GN-B30.7 / SOLERA 2 X 3/8 X 76.5",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 76.5,
+      "qty": 4,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 31.2,
+      "theoretical_kg": 29.46
+    },
+    {
+      "ref": "TK08699",
+      "part_no": "GN-B30",
+      "product_name": "GN-B30 / SOLERA 2 X 3/8 X 229.057",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 229.057,
+      "qty": 14,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL1, HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 323.68,
+      "theoretical_kg": 308.72
+    },
+    {
+      "ref": "TK08698",
+      "part_no": "GN-B24",
+      "product_name": "GN-B24 / TUBO 1 1/4 CED 40 X 1.938",
+      "profile_desc": "TUBO 1 1/4 CED 40",
+      "length_in": 1.938,
+      "qty": 714,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "CL1, FL4, FL6, FS3, GL1, HL1",
+      "stock_code": "250302000",
+      "stock_name": "TUBO 1 1/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 19.56,
+      "component_kg": 121.38,
+      "theoretical_kg": 114.58
+    },
+    {
+      "ref": "TK08697",
+      "part_no": "GN-B23",
+      "product_name": "GN-B23 / ANGULO 2 X 3/16 X 99",
+      "profile_desc": "ANGULO 2 X 3/16",
+      "length_in": 99.0,
+      "qty": 36,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "HL3",
+      "stock_code": "450301000",
+      "stock_name": "ANGULO 3/16 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 22.15,
+      "component_kg": 371.16,
+      "theoretical_kg": 328.71
+    },
+    {
+      "ref": "TK08696",
+      "part_no": "GN-B22",
+      "product_name": "GN-B22 / SOLERA 2 X 3/8 X 23",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 23.0,
+      "qty": 14,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL1, HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 33.32,
+      "theoretical_kg": 31.0
+    },
+    {
+      "ref": "TK08695",
+      "part_no": "GN-B20.3",
+      "product_name": "GN-B20.3 / SOLERA 2 1/2 X 3/8 X 42.5",
+      "profile_desc": "SOLERA 2 1/2 X 3/8",
+      "length_in": 42.5,
+      "qty": 4,
+      "operations": [
+        "METALERA",
+        "DOBLADORA"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA"
+      ],
+      "cda": "HL1",
+      "stock_code": "450902000",
+      "stock_name": "SOLERA 3/8 X 2 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 29.0,
+      "component_kg": 18.76,
+      "theoretical_kg": 20.53
+    },
+    {
+      "ref": "TK08694",
+      "part_no": "GN-B17",
+      "product_name": "GN-B17 / SOLERA 2 X 3/8 X 38.767",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 38.767,
+      "qty": 26,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "XS12",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 98.54,
+      "theoretical_kg": 97.03
+    },
+    {
+      "ref": "TK08693",
+      "part_no": "GN-B14",
+      "product_name": "GN-B14 / PTR 2 X 2 X CAL 11 X 3",
+      "profile_desc": "PTR 2 X 2 X CAL 11",
+      "length_in": 3.0,
+      "qty": 308,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "GL3, HL1",
+      "stock_code": "150204000",
+      "stock_name": "PTR 2 X 2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 26.28,
+      "component_kg": 110.88,
+      "theoretical_kg": 102.8
+    },
+    {
+      "ref": "TK08692",
+      "part_no": "GN-B13.8",
+      "product_name": "GN-B13.8 / SOLERA 2 1/2 X 3/8 X 218",
+      "profile_desc": "SOLERA 2 1/2 X 3/8",
+      "length_in": 218.0,
+      "qty": 4,
+      "operations": [
+        "METALERA",
+        "DOBLADORA"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA"
+      ],
+      "cda": "HL1",
+      "stock_code": "450902000",
+      "stock_name": "SOLERA 3/8 X 2 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 29.0,
+      "component_kg": 90.08,
+      "theoretical_kg": 105.3
+    },
+    {
+      "ref": "TK08691",
+      "part_no": "GN-B13.5",
+      "product_name": "GN-B13.5 / SOLERA 2 1/2 X 3/8 X 211",
+      "profile_desc": "SOLERA 2 1/2 X 3/8",
+      "length_in": 211.0,
+      "qty": 4,
+      "operations": [
+        "METALERA",
+        "DOBLADORA"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA"
+      ],
+      "cda": "HL1",
+      "stock_code": "450902000",
+      "stock_name": "SOLERA 3/8 X 2 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 29.0,
+      "component_kg": 85.24,
+      "theoretical_kg": 101.92
+    },
+    {
+      "ref": "TK08690",
+      "part_no": "GN-B13",
+      "product_name": "GN-B13 / SOLERA 2 1/2 X 3/8 X 239.79",
+      "profile_desc": "SOLERA 2 1/2 X 3/8",
+      "length_in": 239.79,
+      "qty": 24,
+      "operations": [
+        "METALERA",
+        "DOBLADORA"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA"
+      ],
+      "cda": "HL1",
+      "stock_code": "450902000",
+      "stock_name": "SOLERA 3/8 X 2 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 29.0,
+      "component_kg": 696.0,
+      "theoretical_kg": 694.94
+    },
+    {
+      "ref": "TK08689",
+      "part_no": "GN-B06.3",
+      "product_name": "GN-B06.3 / SOLERA 2 X 3/8 X 199",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 199.0,
+      "qty": 10,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 195.2,
+      "theoretical_kg": 191.58
+    },
+    {
+      "ref": "TK08688",
+      "part_no": "GN-B06.2",
+      "product_name": "GN-B06.2 / SOLERA 2 X 3/8 X 219.264",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 219.264,
+      "qty": 4,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 92.48,
+      "theoretical_kg": 84.43
+    },
+    {
+      "ref": "TK08687",
+      "part_no": "GN-B06",
+      "product_name": "GN-B06 / SOLERA 2 X 3/8 X 223.764",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 223.764,
+      "qty": 32,
+      "operations": [
+        "SOLDADURA"
+      ],
+      "machine": null,
+      "op2": [
+        "SOLDADURA"
+      ],
+      "cda": "HL1, HL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 696.96,
+      "theoretical_kg": 689.34
+    },
+    {
+      "ref": "TK08686",
+      "part_no": "GN-B02",
+      "product_name": "GN-B02 / CANAL 3 DE 5.20 KG/M X 93.25",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 93.25,
+      "qty": 662,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "CL2, GL2, KL3",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 9572.52,
+      "theoretical_kg": 8153.5
+    },
+    {
+      "ref": "TK08685",
+      "part_no": "GN-A35",
+      "product_name": "GN-A35 / TUBO 1 CED 30 X 4",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 4.0,
+      "qty": 23,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "AL4",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 3.45,
+      "theoretical_kg": 3.51
+    },
+    {
+      "ref": "TK08684",
+      "part_no": "GN-A33.2",
+      "product_name": "GN-A33.2 / TUBO 1 CED 30 X 59.75",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 59.75,
+      "qty": 14,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "AL4",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 32.06,
+      "theoretical_kg": 31.87
+    },
+    {
+      "ref": "TK08683",
+      "part_no": "GN-A33",
+      "product_name": "GN-A33 / TUBO 1 CED 30 X 56",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 56.0,
+      "qty": 8,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "AL4",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 17.04,
+      "theoretical_kg": 17.07
+    },
+    {
+      "ref": "TK08682",
+      "part_no": "GN-A32.2",
+      "product_name": "GN-A32.2 / TUBO 3/4 CED 30 X 16",
+      "profile_desc": "TUBO 3/4 CED 30",
+      "length_in": 16.0,
+      "qty": 14,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "AS4",
+      "stock_code": "250204000",
+      "stock_name": "TUBO 3/4 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.78,
+      "component_kg": 6.44,
+      "theoretical_kg": 6.43
+    },
+    {
+      "ref": "TK08681",
+      "part_no": "GN-A32",
+      "product_name": "GN-A32 / TUBO 3/4 CED 30 X 5",
+      "profile_desc": "TUBO 3/4 CED 30",
+      "length_in": 5.0,
+      "qty": 6,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "AS4",
+      "stock_code": "250204000",
+      "stock_name": "TUBO 3/4 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.78,
+      "component_kg": 0.84,
+      "theoretical_kg": 0.86
+    },
+    {
+      "ref": "TK08680",
+      "part_no": "GN-A31",
+      "product_name": "GN-A31 / TUBO 1 CED 30 X 37.25",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 37.25,
+      "qty": 22,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "AL5",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 31.02,
+      "theoretical_kg": 31.22
+    },
+    {
+      "ref": "TK08679",
+      "part_no": "GN-A23",
+      "product_name": "GN-A23 / CR 1018 - 1/2 DIA X 12.953",
+      "profile_desc": "CR 1018 - 1/2 DIA",
+      "length_in": 12.953,
+      "qty": 35,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "AS8, PR",
+      "stock_code": "300107000",
+      "stock_name": "REDONDO 1018 DIA 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 6.04,
+      "component_kg": 11.9,
+      "theoretical_kg": 11.4
+    },
+    {
+      "ref": "TK08678",
+      "part_no": "GN-A22",
+      "product_name": "GN-A22 / VARILLA NEGRA 1/2 X 10.569",
+      "profile_desc": "VARILLA NEGRA 1/2",
+      "length_in": 10.569,
+      "qty": 63,
+      "operations": [
+        "METALERA",
+        "DOBLADORA BARRAS"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA BARRAS"
+      ],
+      "cda": "AS1, ES4, XS7",
+      "stock_code": "350102000",
+      "stock_name": "REDONDO A36 DIA 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 6.04,
+      "component_kg": 15.75,
+      "theoretical_kg": 16.75
+    },
+    {
+      "ref": "TK08677",
+      "part_no": "GN-A19",
+      "product_name": "GN-A19 / VARILLA NEGRA 1/2 X 13.133",
+      "profile_desc": "VARILLA NEGRA 1/2",
+      "length_in": 13.133,
+      "qty": 46,
+      "operations": [
+        "METALERA",
+        "PRENSA"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "PRENSA"
+      ],
+      "cda": "XS6",
+      "stock_code": "350102000",
+      "stock_name": "REDONDO A36 DIA 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 6.04,
+      "component_kg": 15.64,
+      "theoretical_kg": 15.19
+    },
+    {
+      "ref": "TK08676",
+      "part_no": "GN-A18.2",
+      "product_name": "GN-A18.2 / PTR 3 X 3 X CAL 3/16 X 4",
+      "profile_desc": "PTR 3 X 3 X CAL 3/16",
+      "length_in": 4.0,
+      "qty": 21,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "AS7, XS21",
+      "stock_code": "150605000",
+      "stock_name": "PTR 3 X 3 CAL 3/16 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 62.47,
+      "component_kg": 23.94,
+      "theoretical_kg": 21.85
+    },
+    {
+      "ref": "TK08675",
+      "part_no": "GN-A05.1",
+      "product_name": "GN-A05.1 / PTR 2 X 5 X CAL 3/16 X 53",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 53.0,
+      "qty": 14,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "AS7",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 253.4,
+      "theoretical_kg": 228.8
+    },
+    {
+      "ref": "TK08674",
+      "part_no": "GN-A05",
+      "product_name": "GN-A05 / PTR 2 X 5 X CAL 3/16 X 38.75",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 38.75,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "AS7",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 79.2,
+      "theoretical_kg": 71.69
+    },
+    {
+      "ref": "TK08673",
+      "part_no": "GN-A04.2",
+      "product_name": "GN-A04.2 / CANAL 3 DE 5.20 KG/M X 45.375",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 45.375,
+      "qty": 21,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "AL5, AS4",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 148.22,
+      "theoretical_kg": 125.86
+    },
+    {
+      "ref": "TK08672",
+      "part_no": "GN-A04.1",
+      "product_name": "GN-A04.1 / CANAL 3 DE 5.20 KG/M X 65.688",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 65.688,
+      "qty": 33,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "AL5, AS4",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 337.26,
+      "theoretical_kg": 286.31
+    },
+    {
+      "ref": "TK08671",
+      "part_no": "F8-C01",
+      "product_name": "F8-C01 / CANAL 3 DE 5.20 KG/M X 76",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 76.0,
+      "qty": 64,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS16",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 775.04,
+      "theoretical_kg": 642.44
+    },
+    {
+      "ref": "TK08670",
+      "part_no": "F8-B17",
+      "product_name": "F8-B17 / PTR 1 X 2 X CAL 11 X 12.5",
+      "profile_desc": "PTR 1 X 2 X CAL 11",
+      "length_in": 12.5,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "XS21",
+      "stock_code": "150203000",
+      "stock_name": "PTR 2 X 1 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 19.02,
+      "component_kg": 12.68,
+      "theoretical_kg": 4.03
+    },
+    {
+      "ref": "TK08669",
+      "part_no": "F8-B16",
+      "product_name": "F8-B16 / PTR 2 X 2 X CAL 11 X 18.125",
+      "profile_desc": "PTR 2 X 2 X CAL 11",
+      "length_in": 18.125,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "XS21",
+      "stock_code": "150204000",
+      "stock_name": "PTR 2 X 2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 26.28,
+      "component_kg": 17.52,
+      "theoretical_kg": 8.07
+    },
+    {
+      "ref": "TK08668",
+      "part_no": "F8-B15",
+      "product_name": "F8-B15 / TUBO 1 CED 30 X 26",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 26.0,
+      "qty": 4,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "GL2",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 5.0,
+      "theoretical_kg": 3.96
+    },
+    {
+      "ref": "TK08667",
+      "part_no": "F8-B04",
+      "product_name": "F8-B04 / ANGULO 2 X 3/16 X 58",
+      "profile_desc": "ANGULO 2 X 3/16",
+      "length_in": 58.0,
+      "qty": 4,
+      "operations": [
+        "METALERA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "GL3",
+      "stock_code": "450301000",
+      "stock_name": "ANGULO 3/16 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 22.15,
+      "component_kg": 22.16,
+      "theoretical_kg": 21.4
+    },
+    {
+      "ref": "TK08666",
+      "part_no": "F8-B03",
+      "product_name": "F8-B03 / ANGULO 2 X 3/16 X 25",
+      "profile_desc": "ANGULO 2 X 3/16",
+      "length_in": 25.0,
+      "qty": 4,
+      "operations": [
+        "METALERA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "GL3",
+      "stock_code": "450301000",
+      "stock_name": "ANGULO 3/16 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 22.15,
+      "component_kg": 9.56,
+      "theoretical_kg": 9.22
+    },
+    {
+      "ref": "TK08665",
+      "part_no": "F8-B01",
+      "product_name": "F8-B01 / IPR 8 DE 14.90 KG/M X 69.125",
+      "profile_desc": "IPR 8 DE 14.90 KG/M",
+      "length_in": 69.125,
+      "qty": 8,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "GL2",
+      "stock_code": "100201000",
+      "stock_name": "IPR 8 X 4 DE 14.9 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 181.53,
+      "component_kg": 221.2,
+      "theoretical_kg": 209.0
+    },
+    {
+      "ref": "TK08664",
+      "part_no": "F8-A48",
+      "product_name": "F8-A48 / ANGULO 2 X 1/8 X 70",
+      "profile_desc": "ANGULO 2 X 1/8",
+      "length_in": 70.0,
+      "qty": 6,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "GL2",
+      "stock_code": "450201000",
+      "stock_name": "ANGULO 1/8 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 15.6,
+      "component_kg": 33.66,
+      "theoretical_kg": 27.28
+    },
+    {
+      "ref": "TK08663",
+      "part_no": "F8-A46",
+      "product_name": "F8-A46 / ANGULO 2 X 3/16 X 37.75",
+      "profile_desc": "ANGULO 2 X 3/16",
+      "length_in": 37.75,
+      "qty": 4,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "GL3",
+      "stock_code": "450301000",
+      "stock_name": "ANGULO 3/16 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 22.15,
+      "component_kg": 14.43,
+      "theoretical_kg": 13.93
+    },
+    {
+      "ref": "TK08662",
+      "part_no": "F8-A45",
+      "product_name": "F8-A45 / TUBO 1 CED 30 X 8.5",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 8.5,
+      "qty": 4,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "GL2",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 1.64,
+      "theoretical_kg": 1.3
+    },
+    {
+      "ref": "TK08661",
+      "part_no": "F8-A44",
+      "product_name": "F8-A44 / SOLERA 2 X 3/8 X 56.304",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 56.304,
+      "qty": 6,
+      "operations": [
+        "METALERA",
+        "DOBLADORA"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA"
+      ],
+      "cda": "GL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 33.96,
+      "theoretical_kg": 32.52
+    },
+    {
+      "ref": "TK08660",
+      "part_no": "F8-A43",
+      "product_name": "F8-A43 / TUBO 1 CED 30 X 34.25",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 34.25,
+      "qty": 4,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS12",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 6.6,
+      "theoretical_kg": 5.22
+    },
+    {
+      "ref": "TK08659",
+      "part_no": "F8-A42",
+      "product_name": "F8-A42 / TUBO 1 CED 30 X 25",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 25.0,
+      "qty": 4,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS12",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 4.8,
+      "theoretical_kg": 3.81
+    },
+    {
+      "ref": "TK08658",
+      "part_no": "F8-A41",
+      "product_name": "F8-A41 / TUBO 1 CED 30 X 6.625",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 6.625,
+      "qty": 4,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "LL2, LL3, XS12",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 1.28,
+      "theoretical_kg": 1.01
+    },
+    {
+      "ref": "TK08657",
+      "part_no": "F8-A40",
+      "product_name": "F8-A40 / TUBO 1 CED 30 X 22",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 22.0,
+      "qty": 3,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS12",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 3.18,
+      "theoretical_kg": 2.51
+    },
+    {
+      "ref": "TK08656",
+      "part_no": "F8-A37",
+      "product_name": "F8-A37 / SOLERA 2 X 3/8 X 80.055",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 80.055,
+      "qty": 4,
+      "operations": [
+        "METALERA",
+        "DOBLADORA"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA"
+      ],
+      "cda": "XS13",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 31.72,
+      "theoretical_kg": 30.83
+    },
+    {
+      "ref": "TK08655",
+      "part_no": "F8-A34",
+      "product_name": "F8-A34 / SOLERA 2 1/2 X 3/16 X 95",
+      "profile_desc": "SOLERA 2 1/2 X 3/16",
+      "length_in": 95.0,
+      "qty": 4,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "CL2, GL2",
+      "stock_code": "450801000",
+      "stock_name": "SOLERA 3/16 X 2 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 14.52,
+      "component_kg": 29.04,
+      "theoretical_kg": 22.97
+    },
+    {
+      "ref": "TK08654",
+      "part_no": "F8-A32",
+      "product_name": "F8-A32 / CANAL 3 DE 5.20 KG/M X 15.5",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 15.5,
+      "qty": 10,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "GL2",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 25.0,
+      "theoretical_kg": 20.47
+    },
+    {
+      "ref": "TK08653",
+      "part_no": "F8-A24",
+      "product_name": "F8-A24 / ANGULO 2 X 3/16 X 79.5",
+      "profile_desc": "ANGULO 2 X 3/16",
+      "length_in": 79.5,
+      "qty": 8,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "GL3",
+      "stock_code": "450301000",
+      "stock_name": "ANGULO 3/16 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 22.15,
+      "component_kg": 59.2,
+      "theoretical_kg": 58.66
+    },
+    {
+      "ref": "TK08652",
+      "part_no": "F8-A09.2",
+      "product_name": "F8-A09.2 / SOLERA 2 X 3/8 X 221.251",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 221.251,
+      "qty": 6,
+      "operations": [
+        "METALERA",
+        "DOBLADORA"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA"
+      ],
+      "cda": "GL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 133.38,
+      "theoretical_kg": 127.8
+    },
+    {
+      "ref": "TK08651",
+      "part_no": "F8-A09",
+      "product_name": "F8-A09 / SOLERA 2 X 3/8 X 229.564",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 229.564,
+      "qty": 2,
+      "operations": [
+        "METALERA",
+        "DOBLADORA"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA"
+      ],
+      "cda": "GL3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 46.14,
+      "theoretical_kg": 44.2
+    },
+    {
+      "ref": "TK08650",
+      "part_no": "F8-A06M",
+      "product_name": "F8-A06M / PTR 2 X 6 X CAL 11 X 240",
+      "profile_desc": "PTR 2 X 6 X CAL 11",
+      "length_in": 240.0,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "GL1",
+      "stock_code": "150212000",
+      "stock_name": "PTR 6 X 2 CAL 11 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 112.36,
+      "component_kg": 56.18,
+      "theoretical_kg": 56.14
+    },
+    {
+      "ref": "TK08649",
+      "part_no": "F8-A06.2M",
+      "product_name": "F8-A06.2M / PTR 2 X 6 X CAL 11 X 288",
+      "profile_desc": "PTR 2 X 6 X CAL 11",
+      "length_in": 288.0,
+      "qty": 3,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "GL1",
+      "stock_code": "150212000",
+      "stock_name": "PTR 6 X 2 CAL 11 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 112.36,
+      "component_kg": 337.08,
+      "theoretical_kg": 202.12
+    },
+    {
+      "ref": "TK08648",
+      "part_no": "F8-A06.2",
+      "product_name": "F8-A06.2 / PTR 2 X 6 X CAL 11 X 288",
+      "profile_desc": "PTR 2 X 6 X CAL 11",
+      "length_in": 288.0,
+      "qty": 3,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "GL1",
+      "stock_code": "150212000",
+      "stock_name": "PTR 6 X 2 CAL 11 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 112.36,
+      "component_kg": 337.08,
+      "theoretical_kg": 202.12
+    },
+    {
+      "ref": "TK08647",
+      "part_no": "F8-A06",
+      "product_name": "F8-A06 / PTR 2 X 6 X CAL 11 X 240",
+      "profile_desc": "PTR 2 X 6 X CAL 11",
+      "length_in": 240.0,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "GL1",
+      "stock_code": "150212000",
+      "stock_name": "PTR 6 X 2 CAL 11 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 112.36,
+      "component_kg": 56.18,
+      "theoretical_kg": 56.14
+    },
+    {
+      "ref": "TK08646",
+      "part_no": "F8-A01.2",
+      "product_name": "F8-A01.2 / IPR 8 DE 14.90 KG/M X 292.5",
+      "profile_desc": "IPR 8 DE 14.90 KG/M",
+      "length_in": 292.5,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "GL2",
+      "stock_code": "100201000",
+      "stock_name": "IPR 8 X 4 DE 14.9 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 181.53,
+      "component_kg": 615.52,
+      "theoretical_kg": 442.19
+    },
+    {
+      "ref": "TK08645",
+      "part_no": "DR-C98",
+      "product_name": "DR-C98 / TUBO 1 CED 30 X 40",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 40.0,
+      "qty": 6,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "AL5, AL4",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 10.08,
+      "theoretical_kg": 9.14
+    },
+    {
+      "ref": "TK08644",
+      "part_no": "DR-C97",
+      "product_name": "DR-C97 / TUBO 1 CED 30 X 65",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 65.0,
+      "qty": 6,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "AL4",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 17.64,
+      "theoretical_kg": 14.86
+    },
+    {
+      "ref": "TK08643",
+      "part_no": "DR-C41",
+      "product_name": "DR-C41 / TUBO 1 CED 30 X 23",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 23.0,
+      "qty": 6,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "AS4",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 5.82,
+      "theoretical_kg": 5.26
+    },
+    {
+      "ref": "TK08642",
+      "part_no": "DR-C05.1",
+      "product_name": "DR-C05.1 / PTR 2 X 5 X CAL 3/16 X 64.563",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 64.563,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "AS7",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 120.0,
+      "theoretical_kg": 119.45
+    },
+    {
+      "ref": "TK08641",
+      "part_no": "DR-A29",
+      "product_name": "DR-A29 / VARILLA NEGRA 1/4 X 4.662",
+      "profile_desc": "VARILLA NEGRA 1/4",
+      "length_in": 4.662,
+      "qty": 48,
+      "operations": [
+        "METALERA",
+        "DOBLADORA BARRAS"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA BARRAS"
+      ],
+      "cda": "AS9, CL3, CL4, EL1, JL3, LL2, XS20, CS7, JS3",
+      "stock_code": "350103000",
+      "stock_name": "REDONDO A36 DIA 1/4 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 3.02,
+      "component_kg": 1.44,
+      "theoretical_kg": 2.81
+    },
+    {
+      "ref": "TK08640",
+      "part_no": "DR-A13",
+      "product_name": "DR-A13 / PTR 2 X 2 X CAL 3/16 X 32",
+      "profile_desc": "PTR 2 X 2 X CAL 3/16",
+      "length_in": 32.0,
+      "qty": 12,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "XS2",
+      "stock_code": "150602000",
+      "stock_name": "PTR 2 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 39.23,
+      "component_kg": 79.32,
+      "theoretical_kg": 62.73
+    },
+    {
+      "ref": "TK08639",
+      "part_no": "DL-E25",
+      "product_name": "DL-E25 / TUBO 1/2 CED 80 S/COSTURA X 1.9375",
+      "profile_desc": "TUBO 1/2 CED 80 S/COSTURA",
+      "length_in": 1.9375,
+      "qty": 96,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS17",
+      "stock_code": "250402000",
+      "stock_name": "TUBO SIN COSTURA 1/2 CED 80 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.89,
+      "component_kg": 11.49,
+      "theoretical_kg": 7.79
+    },
+    {
+      "ref": "TK08638",
+      "part_no": "DL-E14.3",
+      "product_name": "DL-E14.3 / PTR 2 X 2 X CAL 11 X 24.125",
+      "profile_desc": "PTR 2 X 2 X CAL 11",
+      "length_in": 24.125,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS18",
+      "stock_code": "150204000",
+      "stock_name": "PTR 2 X 2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 26.28,
+      "component_kg": 12.28,
+      "theoretical_kg": 10.74
+    },
+    {
+      "ref": "TK08637",
+      "part_no": "DL-E14.2",
+      "product_name": "DL-E14.2 / PTR 2 X 2 X CAL 11 X 48.125",
+      "profile_desc": "PTR 2 X 2 X CAL 11",
+      "length_in": 48.125,
+      "qty": 20,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS18",
+      "stock_code": "150204000",
+      "stock_name": "PTR 2 X 2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 26.28,
+      "component_kg": 122.5,
+      "theoretical_kg": 107.08
+    },
+    {
+      "ref": "TK08636",
+      "part_no": "DL-E14",
+      "product_name": "DL-E14 / PTR 2 X 2 X CAL 11 X 36.125",
+      "profile_desc": "PTR 2 X 2 X CAL 11",
+      "length_in": 36.125,
+      "qty": 24,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS18",
+      "stock_code": "150204000",
+      "stock_name": "PTR 2 X 2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 26.28,
+      "component_kg": 110.35,
+      "theoretical_kg": 96.46
+    },
+    {
+      "ref": "TK08635",
+      "part_no": "DL-E08",
+      "product_name": "DL-E08 / CR 1018 - 1 DIA X 4",
+      "profile_desc": "CR 1018 - 1 DIA",
+      "length_in": 4.0,
+      "qty": 24,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS17",
+      "stock_code": "300106000",
+      "stock_name": "REDONDO 1018 DIA 1 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 24.28,
+      "component_kg": 2.47,
+      "theoretical_kg": 9.71
+    },
+    {
+      "ref": "TK08634",
+      "part_no": "DL-E04",
+      "product_name": "DL-E04 / SOLERA 2 X 3/8 X 38.819",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 38.819,
+      "qty": 24,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "XS17",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 110.94,
+      "theoretical_kg": 89.69
+    },
+    {
+      "ref": "TK08633",
+      "part_no": "DL-E01",
+      "product_name": "DL-E01 / PTR 3 X 2 X CAL 3/16 X 94.75",
+      "profile_desc": "PTR 3 X 2 X CAL 3/16",
+      "length_in": 94.75,
+      "qty": 12,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "XS17",
+      "stock_code": "150604000",
+      "stock_name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 50.88,
+      "component_kg": 305.25,
+      "theoretical_kg": 240.89
+    },
+    {
+      "ref": "TK08632",
+      "part_no": "DL-D75",
+      "product_name": "DL-D75 / TUBO 1 CED 30 X 25.125",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 25.125,
+      "qty": 24,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS25",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 24.0,
+      "theoretical_kg": 22.97
+    },
+    {
+      "ref": "TK08631",
+      "part_no": "DL-D73",
+      "product_name": "DL-D73 / TUBO 3/8 CED 80 S/COSTURA X 5",
+      "profile_desc": "TUBO 3/8 CED 80 S/COSTURA",
+      "length_in": 5.0,
+      "qty": 86,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "JL2",
+      "stock_code": "250403000",
+      "stock_name": "TUBO SIN COSTURA 3/8 CED 80 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.6,
+      "component_kg": 12.24,
+      "theoretical_kg": 12.01
+    },
+    {
+      "ref": "TK08630",
+      "part_no": "DL-D72.7",
+      "product_name": "DL-D72.7 / TUBO 3/4 CED 30 X 12.75",
+      "profile_desc": "TUBO 3/4 CED 30",
+      "length_in": 12.75,
+      "qty": 24,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "JL2",
+      "stock_code": "250204000",
+      "stock_name": "TUBO 3/4 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.78,
+      "component_kg": 10.4,
+      "theoretical_kg": 8.78
+    },
+    {
+      "ref": "TK08629",
+      "part_no": "DL-D71",
+      "product_name": "DL-D71 / TUBO 3/8 CED 80 S/COSTURA X 60.625",
+      "profile_desc": "TUBO 3/8 CED 80 S/COSTURA",
+      "length_in": 60.625,
+      "qty": 24,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "JL2",
+      "stock_code": "250403000",
+      "stock_name": "TUBO SIN COSTURA 3/8 CED 80 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.6,
+      "component_kg": 41.43,
+      "theoretical_kg": 40.65
+    },
+    {
+      "ref": "TK08628",
+      "part_no": "DL-D59.7",
+      "product_name": "DL-D59.7 / SOLERA 4 X 1 X 13.75",
+      "profile_desc": "SOLERA 4 X 1",
+      "length_in": 13.75,
+      "qty": 14,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JL1",
+      "stock_code": "450501000",
+      "stock_name": "SOLERA 1 X 4 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 123.65,
+      "component_kg": 151.2,
+      "theoretical_kg": 99.11
+    },
+    {
+      "ref": "TK08627",
+      "part_no": "DL-D59",
+      "product_name": "DL-D59 / SOLERA 4 X 1 X 15.75",
+      "profile_desc": "SOLERA 4 X 1",
+      "length_in": 15.75,
+      "qty": 10,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JL1",
+      "stock_code": "450501000",
+      "stock_name": "SOLERA 1 X 4 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 123.65,
+      "component_kg": 123.63,
+      "theoretical_kg": 81.09
+    },
+    {
+      "ref": "TK08626",
+      "part_no": "DL-D51",
+      "product_name": "DL-D51 / TUBO 1 CED 40 X 1.5",
+      "profile_desc": "TUBO 1 CED 40",
+      "length_in": 1.5,
+      "qty": 36,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JL1",
+      "stock_code": "250303000",
+      "stock_name": "TUBO 1 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 15.0,
+      "component_kg": 3.95,
+      "theoretical_kg": 3.43
+    },
+    {
+      "ref": "TK08625",
+      "part_no": "DL-D46",
+      "product_name": "DL-D46 / CR 1018 - 15/16 DIA X 98.625",
+      "profile_desc": "CR 1018 - 15/16 DIA",
+      "length_in": 98.625,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JL1",
+      "stock_code": "300113000",
+      "stock_name": "REDONDO 1018 DIA 15/16 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 21.65,
+      "component_kg": 57.73,
+      "theoretical_kg": 53.35
+    },
+    {
+      "ref": "TK08624",
+      "part_no": "DL-D26",
+      "product_name": "DL-D26 / ANGULO 2 X 3/16 X 34.5",
+      "profile_desc": "ANGULO 2 X 3/16",
+      "length_in": 34.5,
+      "qty": 24,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "JS3",
+      "stock_code": "450301000",
+      "stock_name": "ANGULO 3/16 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 22.15,
+      "component_kg": 79.35,
+      "theoretical_kg": 76.37
+    },
+    {
+      "ref": "TK08623",
+      "part_no": "DL-D25",
+      "product_name": "DL-D25 / ANGULO 2 X 3/16 X 10",
+      "profile_desc": "ANGULO 2 X 3/16",
+      "length_in": 10.0,
+      "qty": 48,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "XS30",
+      "stock_code": "450301000",
+      "stock_name": "ANGULO 3/16 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 22.15,
+      "component_kg": 45.58,
+      "theoretical_kg": 44.27
+    },
+    {
+      "ref": "TK08622",
+      "part_no": "DL-D24",
+      "product_name": "DL-D24 / ANGULO 2 X 3/16 X 81",
+      "profile_desc": "ANGULO 2 X 3/16",
+      "length_in": 81.0,
+      "qty": 48,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "XS30",
+      "stock_code": "450301000",
+      "stock_name": "ANGULO 3/16 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 22.15,
+      "component_kg": 366.84,
+      "theoretical_kg": 358.59
+    },
+    {
+      "ref": "TK08621",
+      "part_no": "DL-D20",
+      "product_name": "DL-D20 / PTR 5 X 2 X CAL 3/16 X 24",
+      "profile_desc": "PTR 5 X 2 X CAL 3/16",
+      "length_in": 24.0,
+      "qty": 16,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JS3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 121.53,
+      "theoretical_kg": 118.41
+    },
+    {
+      "ref": "TK08620",
+      "part_no": "DL-D03",
+      "product_name": "DL-D03 / PTR 2 X 5 X CAL 3/16 X 34.5",
+      "profile_desc": "PTR 2 X 5 X CAL 3/16",
+      "length_in": 34.5,
+      "qty": 16,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JS3",
+      "stock_code": "150608000",
+      "stock_name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 148.11,
+      "component_kg": 174.7,
+      "theoretical_kg": 170.21
+    },
+    {
+      "ref": "TK08619",
+      "part_no": "DL-B71",
+      "product_name": "DL-B71 / TUBO 1 CED 30 X 14.875",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 14.875,
+      "qty": 5,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS34",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 3.49,
+      "theoretical_kg": 2.83
+    },
+    {
+      "ref": "TK08618",
+      "part_no": "DL-B66",
+      "product_name": "DL-B66 / TUBO 1 CED 30 X 28.188",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 28.188,
+      "qty": 5,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS34",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 6.61,
+      "theoretical_kg": 5.37
+    },
+    {
+      "ref": "TK08617",
+      "part_no": "DL-B63",
+      "product_name": "DL-B63 / TUBO 1 CED 30 X 3.75",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 3.75,
+      "qty": 5,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS34",
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 0.88,
+      "theoretical_kg": 0.71
+    },
+    {
+      "ref": "TK08616",
+      "part_no": "DL-B60",
+      "product_name": "DL-B60 / TUBO 1/2 CED 30  X 73.313",
+      "profile_desc": "TUBO 1/2 CED 30",
+      "length_in": 73.313,
+      "qty": 5,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "JL4, LL1",
+      "stock_code": "250202000",
+      "stock_name": "TUBO 1/2 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 5.7,
+      "component_kg": 12.35,
+      "theoretical_kg": 8.85
+    },
+    {
+      "ref": "TK08615",
+      "part_no": "DL-B34.2",
+      "product_name": "DL-B34.2 / CR 1018 - 1/2 DIA X 12.207",
+      "profile_desc": "CR 1018 - 1/2 DIA",
+      "length_in": 12.207,
+      "qty": 6,
+      "operations": [
+        "SIERRA CINTA",
+        "DOBLADORA BARRAS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "DOBLADORA BARRAS"
+      ],
+      "cda": "CL4, JL3, LL1, DL1, JS2, XS5",
+      "stock_code": "300107000",
+      "stock_name": "REDONDO 1018 DIA 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 6.04,
+      "component_kg": 2.9,
+      "theoretical_kg": 1.84
+    },
+    {
+      "ref": "TK08614",
+      "part_no": "DL-B24",
+      "product_name": "DL-B24 / TUBO 1 CED 30 X 40",
+      "profile_desc": "TUBO 1 CED 30",
+      "length_in": 40.0,
+      "qty": 10,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": null,
+      "stock_code": "250201000",
+      "stock_name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.0,
+      "component_kg": 18.76,
+      "theoretical_kg": 15.24
+    },
+    {
+      "ref": "TK08613",
+      "part_no": "DL-B23",
+      "product_name": "DL-B23 / TUBO 1/2 CED 30  X 30",
+      "profile_desc": "TUBO 1/2 CED 30",
+      "length_in": 30.0,
+      "qty": 3,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "AS10",
+      "stock_code": "250202000",
+      "stock_name": "TUBO 1/2 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 5.7,
+      "component_kg": 3.04,
+      "theoretical_kg": 2.17
+    },
+    {
+      "ref": "TK08612",
+      "part_no": "DL-A04",
+      "product_name": "DL-A04 / PTR 3 X 3 X CAL 3/16 X 78.75",
+      "profile_desc": "PTR 3 X 3 X CAL 3/16",
+      "length_in": 78.75,
+      "qty": 12,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JL3",
+      "stock_code": "150605000",
+      "stock_name": "PTR 3 X 3 CAL 3/16 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 62.47,
+      "component_kg": 292.81,
+      "theoretical_kg": 245.81
+    },
+    {
+      "ref": "TK08611",
+      "part_no": "DL-A02",
+      "product_name": "DL-A02 / CANAL 3 DE 5.20 KG/M X 82.5",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 82.5,
+      "qty": 14,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JL3",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 249.2,
+      "theoretical_kg": 152.55
+    },
+    {
+      "ref": "TK08610",
+      "part_no": "DL-A01.4",
+      "product_name": "DL-A01.4 / IPR 8 DE 19.30KG/M X 187.75",
+      "profile_desc": "IPR 8 DE 19.30KG/M",
+      "length_in": 187.75,
+      "qty": 14,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JL3",
+      "stock_code": "100202000",
+      "stock_name": "IPR 8 X 4 DE 19.3 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 235.46,
+      "component_kg": 1648.22,
+      "theoretical_kg": 1288.54
+    },
+    {
+      "ref": "TK08609",
+      "part_no": "DL-A01",
+      "product_name": "DL-A01 / IPR 8 DE 19.30KG/M X 161.75",
+      "profile_desc": "IPR 8 DE 19.30KG/M",
+      "length_in": 161.75,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "JL3",
+      "stock_code": "100202000",
+      "stock_name": "IPR 8 X 4 DE 19.3 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 235.46,
+      "component_kg": 470.92,
+      "theoretical_kg": 317.17
+    },
+    {
+      "ref": "TK08608",
+      "part_no": "C8-B07",
+      "product_name": "C8-B07 / SOLERA 2 X 3/8 X 21.75",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 21.75,
+      "qty": 8,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "FS3",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 16.96,
+      "theoretical_kg": 16.75
+    },
+    {
+      "ref": "TK08607",
+      "part_no": "C8-B03M",
+      "product_name": "C8-B03M / CANAL 3 DE 5.20 KG/M X 51.1875",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 51.1875,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "FS3",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 50.16,
+      "theoretical_kg": 27.04
+    },
+    {
+      "ref": "TK08606",
+      "part_no": "C8-B03",
+      "product_name": "C8-B03 / CANAL 3 DE 5.20 KG/M X 51.1875",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 51.1875,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS"
+      ],
+      "cda": "FS3",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 50.16,
+      "theoretical_kg": 27.04
+    },
+    {
+      "ref": "TK08605",
+      "part_no": "C8-B01M",
+      "product_name": "C8-B01M / CANAL 8 DE 17.11 KG/M X 50.097",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 50.097,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "FS3",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 88.76,
+      "theoretical_kg": 87.09
+    },
+    {
+      "ref": "TK08604",
+      "part_no": "C8-B01",
+      "product_name": "C8-B01 / CANAL 8 DE 17.11 KG/M X 50.097",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 50.097,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "PLASMA M."
+      ],
+      "cda": "FS3",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 88.76,
+      "theoretical_kg": 87.09
+    },
+    {
+      "ref": "TK08603",
+      "part_no": "C8-A57",
+      "product_name": "C8-A57 / TUBO 3/4 CED 30 X 75",
+      "profile_desc": "TUBO 3/4 CED 30",
+      "length_in": 75.0,
+      "qty": 4,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "FL7",
+      "stock_code": "250204000",
+      "stock_name": "TUBO 3/4 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.78,
+      "component_kg": 14.74,
+      "theoretical_kg": 8.61
+    },
+    {
+      "ref": "TK08602",
+      "part_no": "C8-A38",
+      "product_name": "C8-A38 / TUBO 3/4 CED 30 X 46",
+      "profile_desc": "TUBO 3/4 CED 30",
+      "length_in": 46.0,
+      "qty": 4,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "FL1",
+      "stock_code": "250204000",
+      "stock_name": "TUBO 3/4 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 6.78,
+      "component_kg": 9.04,
+      "theoretical_kg": 5.28
+    },
+    {
+      "ref": "TK08601",
+      "part_no": "C8-A37",
+      "product_name": "C8-A37 / VARILLA NEGRA 1/2 X 9.821",
+      "profile_desc": "VARILLA NEGRA 1/2",
+      "length_in": 9.821,
+      "qty": 8,
+      "operations": [
+        "METALERA",
+        "DOBLADORA BARRAS"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA BARRAS"
+      ],
+      "cda": "FL1, GL4",
+      "stock_code": "350102000",
+      "stock_name": "REDONDO A36 DIA 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 6.04,
+      "component_kg": 5.04,
+      "theoretical_kg": 1.98
+    },
+    {
+      "ref": "TK08600",
+      "part_no": "C8-A36M",
+      "product_name": "C8-A36M / CR 1018 - 1/2 DIA X 12.875",
+      "profile_desc": "CR 1018 - 1/2 DIA",
+      "length_in": 12.875,
+      "qty": 4,
+      "operations": [
+        "METALERA",
+        "DOBLADORA BARRAS"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA BARRAS"
+      ],
+      "cda": "FL3",
+      "stock_code": "300107000",
+      "stock_name": "REDONDO 1018 DIA 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 6.04,
+      "component_kg": 1.4,
+      "theoretical_kg": 1.3
+    },
+    {
+      "ref": "TK08599",
+      "part_no": "C8-A36",
+      "product_name": "C8-A36 / CR 1018 - 1/2 DIA X 12.875",
+      "profile_desc": "CR 1018 - 1/2 DIA",
+      "length_in": 12.875,
+      "qty": 4,
+      "operations": [
+        "METALERA",
+        "DOBLADORA BARRAS"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA BARRAS"
+      ],
+      "cda": "FL3",
+      "stock_code": "300107000",
+      "stock_name": "REDONDO 1018 DIA 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 6.04,
+      "component_kg": 1.4,
+      "theoretical_kg": 1.3
+    },
+    {
+      "ref": "TK08598",
+      "part_no": "C8-A28.2",
+      "product_name": "C8-A28.2 / SOLERA 2 X 3/8 X 124",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 124.0,
+      "qty": 2,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "FL7",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 25.04,
+      "theoretical_kg": 23.88
+    },
+    {
+      "ref": "TK08597",
+      "part_no": "C8-A28",
+      "product_name": "C8-A28 / SOLERA 2 X 3/8 X 100",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 100.0,
+      "qty": 6,
+      "operations": [
+        "METALERA"
+      ],
+      "machine": "METALERA",
+      "op2": [],
+      "cda": "FL7",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 60.6,
+      "theoretical_kg": 57.76
+    },
+    {
+      "ref": "TK08596",
+      "part_no": "C8-A21",
+      "product_name": "C8-A21 / SOLERA 2 X 3/8 X 76.221",
+      "profile_desc": "SOLERA 2 X 3/8",
+      "length_in": 76.221,
+      "qty": 4,
+      "operations": [
+        "METALERA",
+        "DOBLADORA"
+      ],
+      "machine": "METALERA",
+      "op2": [
+        "DOBLADORA"
+      ],
+      "cda": "FL4",
+      "stock_code": "450901000",
+      "stock_name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "kg_per_bar": 23.12,
+      "component_kg": 30.64,
+      "theoretical_kg": 29.35
+    },
+    {
+      "ref": "TK08595",
+      "part_no": "C8-A04.1",
+      "product_name": "C8-A04.1 / CANAL 3 DE 5.20 KG/M X 82.5",
+      "profile_desc": "CANAL 3 DE 5.20 KG/M",
+      "length_in": 82.5,
+      "qty": 4,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "FL7",
+      "stock_code": "200101000",
+      "stock_name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 63.44,
+      "component_kg": 55.31,
+      "theoretical_kg": 43.59
+    },
+    {
+      "ref": "TK08594",
+      "part_no": "C8-A04",
+      "product_name": "C8-A04 / IPC 3 X 2 1/4 DE 4.32 KG/M X 82.5",
+      "profile_desc": "IPC 3 X 2 1/4 DE 4.32 KG/M",
+      "length_in": 82.5,
+      "qty": 51,
+      "operations": [
+        "SIERRA CINTA"
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [],
+      "cda": "FL7",
+      "stock_code": "100601000",
+      "stock_name": "VIGA CARROCERA IPC 3 X 2 1/4 DE 4.32 KG/M X 12.00 MTS",
+      "bar_length_m": 12.0,
+      "kg_per_bar": 51.84,
+      "component_kg": 462.06,
+      "theoretical_kg": 461.68
+    },
+    {
+      "ref": "TK08593",
+      "part_no": "C8-A02",
+      "product_name": "C8-A02 / CANAL 8 DE 17.11 KG/M X 80.25",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 80.25,
+      "qty": 8,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "FL1",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 280.64,
+      "theoretical_kg": 279.03
+    },
+    {
+      "ref": "TK08592",
+      "part_no": "C8-A01M",
+      "product_name": "C8-A01M / CANAL 8 DE 17.11 KG/M X 192.5",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 192.5,
+      "qty": 3,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "FL6",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 282.66,
+      "theoretical_kg": 251.0
+    },
+    {
+      "ref": "TK08591",
+      "part_no": "C8-A01.2M",
+      "product_name": "C8-A01.2M / CANAL 8 DE 17.11 KG/M X 240",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 240.0,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "FL6",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 104.38,
+      "theoretical_kg": 104.31
+    },
+    {
+      "ref": "TK08590",
+      "part_no": "C8-A01.2",
+      "product_name": "C8-A01.2 / CANAL 8 DE 17.11 KG/M X 240",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 240.0,
+      "qty": 1,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "FL6",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 104.38,
+      "theoretical_kg": 104.31
+    },
+    {
+      "ref": "TK08589",
+      "part_no": "C8-A01",
+      "product_name": "C8-A01 / CANAL 8 DE 17.11 KG/M X 192.5",
+      "profile_desc": "CANAL 8 DE 17.11 KG/M",
+      "length_in": 192.5,
+      "qty": 3,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "FL6",
+      "stock_code": "200501000",
+      "stock_name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 208.76,
+      "component_kg": 282.66,
+      "theoretical_kg": 251.0
+    },
+    {
+      "ref": "TK08588",
+      "part_no": "BN-B11",
+      "product_name": "BN-B11 / TUBO 1/2 CED 80 S/COSTURA X 3",
+      "profile_desc": "TUBO 1/2 CED 80 S/COSTURA",
+      "length_in": 3.0,
+      "qty": 48,
+      "operations": [
+        "PENDULO"
+      ],
+      "machine": "PENDULO",
+      "op2": [],
+      "cda": "XS18, XS36",
+      "stock_code": "250402000",
+      "stock_name": "TUBO SIN COSTURA 1/2 CED 80 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "kg_per_bar": 9.89,
+      "component_kg": 12.48,
+      "theoretical_kg": 6.03
+    },
+    {
+      "ref": "TK08587",
+      "part_no": "F8-A01",
+      "product_name": "F8-A01 / IPR 8 DE 14.90 KG/M X 244.5",
+      "profile_desc": "IPR 8 DE 14.90 KG/M",
+      "length_in": 244.5,
+      "qty": 2,
+      "operations": [
+        "SIERRA CINTA",
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "machine": "SIERRA CINTA",
+      "op2": [
+        "CORTE C/GRADOS",
+        "PLASMA M."
+      ],
+      "cda": "GL2",
+      "stock_code": "100201000",
+      "stock_name": "IPR 8 X 4 DE 14.9 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "kg_per_bar": 181.53,
+      "component_kg": 307.76,
+      "theoretical_kg": 184.81
+    }
+  ],
+  "stock_items": [
+    {
+      "code": "100201000",
+      "name": "IPR 8 X 4 DE 14.9 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "bar_length_in": 480.3152,
+      "kg_per_bar": 181.53,
+      "kg_per_m": 14.8795,
+      "profile_descs": [
+        "IPR 8 DE 14.90 KG/M"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 3,
+      "total_pieces": 14,
+      "total_length_in": 2212.0,
+      "total_theoretical_kg": 836.0
+    },
+    {
+      "code": "100202000",
+      "name": "IPR 8 X 4 DE 19.3 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "bar_length_in": 480.3152,
+      "kg_per_bar": 235.46,
+      "kg_per_m": 19.3,
+      "profile_descs": [
+        "IPR 8 DE 19.30KG/M"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 2,
+      "total_pieces": 18,
+      "total_length_in": 3275.5,
+      "total_theoretical_kg": 1605.71
+    },
+    {
+      "code": "100601000",
+      "name": "VIGA CARROCERA IPC 3 X 2 1/4 DE 4.32 KG/M X 12.00 MTS",
+      "bar_length_m": 12.0,
+      "bar_length_in": 472.4412,
+      "kg_per_bar": 51.84,
+      "kg_per_m": 4.32,
+      "profile_descs": [
+        "IPC 3 X 2 1/4 DE 4.32 KG/M"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 1,
+      "total_pieces": 51,
+      "total_length_in": 4207.5,
+      "total_theoretical_kg": 461.68
+    },
+    {
+      "code": "150203000",
+      "name": "PTR 2 X 1 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 19.02,
+      "kg_per_m": 3.17,
+      "profile_descs": [
+        "PTR 1 X 2 X CAL 11"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 1,
+      "total_pieces": 4,
+      "total_length_in": 50.0,
+      "total_theoretical_kg": 4.03
+    },
+    {
+      "code": "150204000",
+      "name": "PTR 2 X 2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 26.28,
+      "kg_per_m": 4.38,
+      "profile_descs": [
+        "PTR 2 X 2 X CAL 11"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 8,
+      "total_pieces": 413,
+      "total_length_in": 7764.5,
+      "total_theoretical_kg": 863.83
+    },
+    {
+      "code": "150206000",
+      "name": "PTR 3 X 1 1/2 CAL 11 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 29.94,
+      "kg_per_m": 4.99,
+      "profile_descs": [
+        "PTR 3 X 1 1/2 X CAL 11"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 3,
+      "total_pieces": 6,
+      "total_length_in": 628.579,
+      "total_theoretical_kg": 79.67
+    },
+    {
+      "code": "150212000",
+      "name": "PTR 6 X 2 CAL 11 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "bar_length_in": 480.3152,
+      "kg_per_bar": 112.36,
+      "kg_per_m": 9.2098,
+      "profile_descs": [
+        "PTR 2 X 6 X CAL 11"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 6,
+      "total_pieces": 60,
+      "total_length_in": 5012.776,
+      "total_theoretical_kg": 1172.64
+    },
+    {
+      "code": "150301000",
+      "name": "PTR 1 1/2 X 1 1/2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 17.7,
+      "kg_per_m": 2.95,
+      "profile_descs": [
+        "PTR 1 1/2 X 1 1/2 X CAL 12"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 2,
+      "total_pieces": 5,
+      "total_length_in": 541.27,
+      "total_theoretical_kg": 40.56
+    },
+    {
+      "code": "150302000",
+      "name": "PTR 1 1/4 X 1 1/4 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 14.52,
+      "kg_per_m": 2.42,
+      "profile_descs": [
+        "PTR 1 1/4 X 1 1/4 CAL 12"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 12,
+      "total_pieces": 100,
+      "total_length_in": 7355.33,
+      "total_theoretical_kg": 452.11
+    },
+    {
+      "code": "150304000",
+      "name": "PTR 2 X 2 CAL 12 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 24.6,
+      "kg_per_m": 4.1,
+      "profile_descs": [
+        "PTR 2 X 2 X CAL 12"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 9,
+      "total_pieces": 182,
+      "total_length_in": 13947.31,
+      "total_theoretical_kg": 1452.46
+    },
+    {
+      "code": "150402000",
+      "name": "PTR 2 X 2 CAL 14 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 17.46,
+      "kg_per_m": 2.91,
+      "profile_descs": [
+        "PTR 2 X 2 X CAL 14"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 3,
+      "total_pieces": 10,
+      "total_length_in": 551.084,
+      "total_theoretical_kg": 40.73
+    },
+    {
+      "code": "150403000",
+      "name": "PTR 2 X 1 CAL 14 X 6.00MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 12.9,
+      "kg_per_m": 2.15,
+      "profile_descs": [
+        "PTR 1 X 2 X CAL 14"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 1,
+      "total_pieces": 28,
+      "total_length_in": 1921.36,
+      "total_theoretical_kg": 104.93
+    },
+    {
+      "code": "150601000",
+      "name": "PTR 2 1/2 X 2 1/2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 50.88,
+      "kg_per_m": 8.341,
+      "profile_descs": [
+        "PTR 2 1/2 X 2 1/2 CAL 3/16"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 1,
+      "total_pieces": 14,
+      "total_length_in": 91.0,
+      "total_theoretical_kg": 19.28
+    },
+    {
+      "code": "150602000",
+      "name": "PTR 2 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 39.23,
+      "kg_per_m": 6.4311,
+      "profile_descs": [
+        "PTR 2 X 2 X CAL 3/16"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 4,
+      "total_pieces": 36,
+      "total_length_in": 2027.125,
+      "total_theoretical_kg": 331.13
+    },
+    {
+      "code": "150604000",
+      "name": "PTR 3 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 50.88,
+      "kg_per_m": 8.341,
+      "profile_descs": [
+        "PTR 2 X 3 X CAL 3/16",
+        "PTR 3 X 2 X CAL 3/16"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 22,
+      "total_pieces": 92,
+      "total_length_in": 7010.089,
+      "total_theoretical_kg": 1485.18
+    },
+    {
+      "code": "150605000",
+      "name": "PTR 3 X 3 CAL 3/16 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 62.47,
+      "kg_per_m": 10.241,
+      "profile_descs": [
+        "PTR 3 X 3 X CAL 3/16"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 3,
+      "total_pieces": 39,
+      "total_length_in": 1454.25,
+      "total_theoretical_kg": 378.28
+    },
+    {
+      "code": "150606000",
+      "name": "PTR 4 X 2 CAL 3/16 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 62.59,
+      "kg_per_m": 10.2607,
+      "profile_descs": [
+        "PTR 2 X 4 X CAL 3/16"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 1,
+      "total_pieces": 24,
+      "total_length_in": 1686.0,
+      "total_theoretical_kg": 439.41
+    },
+    {
+      "code": "150608000",
+      "name": "PTR 5 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "bar_length_in": 480.3152,
+      "kg_per_bar": 148.11,
+      "kg_per_m": 12.1402,
+      "profile_descs": [
+        "PTR 2 X 5 X CAL 3/16",
+        "PTR 5 X 2 X CAL 3/16"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 19,
+      "total_pieces": 92,
+      "total_length_in": 4965.088,
+      "total_theoretical_kg": 1531.02
+    },
+    {
+      "code": "150617000",
+      "name": "PTR 4 X 2 CAL 3/16 X 12.20MTS",
+      "bar_length_m": 12.2,
+      "bar_length_in": 480.3152,
+      "kg_per_bar": 125.18,
+      "kg_per_m": 10.2607,
+      "profile_descs": [
+        "PTR 4 X 2 X CAL 3/16"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 3,
+      "total_pieces": 7,
+      "total_length_in": 1525.125,
+      "total_theoretical_kg": 397.48
+    },
+    {
+      "code": "200101000",
+      "name": "CANAL 3 X 5.2 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "bar_length_in": 480.3152,
+      "kg_per_bar": 63.44,
+      "kg_per_m": 5.2,
+      "profile_descs": [
+        "CANAL 3 DE 5.20 KG/M"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 19,
+      "total_pieces": 1434,
+      "total_length_in": 88587.723,
+      "total_theoretical_kg": 11700.68
+    },
+    {
+      "code": "200102000",
+      "name": "CANAL 3 X 6.1 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "bar_length_in": 480.3152,
+      "kg_per_bar": 74.42,
+      "kg_per_m": 6.1,
+      "profile_descs": [
+        "CANAL 3 DE 6.10 KG/M"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 1,
+      "total_pieces": 144,
+      "total_length_in": 2205.072,
+      "total_theoretical_kg": 341.65
+    },
+    {
+      "code": "200201000",
+      "name": "CANAL 4 X 8.04 KG/M X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 49.05,
+      "kg_per_m": 8.041,
+      "profile_descs": [
+        "CANAL 4 DE 8.04 KG/M"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 3,
+      "total_pieces": 24,
+      "total_length_in": 776.0,
+      "total_theoretical_kg": 158.49
+    },
+    {
+      "code": "200401000",
+      "name": "CANAL 6 X 12.20 KG/M X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 74.42,
+      "kg_per_m": 12.2,
+      "profile_descs": [
+        "CANAL 6 DE 12.20 KG/M"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 2,
+      "total_pieces": 14,
+      "total_length_in": 758.878,
+      "total_theoretical_kg": 235.16
+    },
+    {
+      "code": "200501000",
+      "name": "CANAL 8 X 17.11 KG/M X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "bar_length_in": 480.3152,
+      "kg_per_bar": 208.76,
+      "kg_per_m": 17.1115,
+      "profile_descs": [
+        "CANAL 8 DE 17.11 KG/M"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 14,
+      "total_pieces": 64,
+      "total_length_in": 10458.026,
+      "total_theoretical_kg": 4545.38
+    },
+    {
+      "code": "250101000",
+      "name": "TUBO 8 X 3/16 X 12.20 MTS",
+      "bar_length_m": 12.2,
+      "bar_length_in": 480.3152,
+      "kg_per_bar": 307.92,
+      "kg_per_m": 25.2393,
+      "profile_descs": [
+        "TUBO 8 X 3/16"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 2,
+      "total_pieces": 58,
+      "total_length_in": 3441.84,
+      "total_theoretical_kg": 2206.49
+    },
+    {
+      "code": "250201000",
+      "name": "TUBO 1 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 9.0,
+      "kg_per_m": 1.5,
+      "profile_descs": [
+        "TUBO 1 CED 30"
+      ],
+      "machines": [
+        "PENDULO"
+      ],
+      "line_count": 25,
+      "total_pieces": 207,
+      "total_length_in": 5357.315,
+      "total_theoretical_kg": 204.11
+    },
+    {
+      "code": "250202000",
+      "name": "TUBO 1/2 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 5.7,
+      "kg_per_m": 0.95,
+      "profile_descs": [
+        "TUBO 1/2 CED 30"
+      ],
+      "machines": [
+        "PENDULO"
+      ],
+      "line_count": 6,
+      "total_pieces": 68,
+      "total_length_in": 1106.565,
+      "total_theoretical_kg": 26.7
+    },
+    {
+      "code": "250204000",
+      "name": "TUBO 3/4 CED 30 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 6.78,
+      "kg_per_m": 1.13,
+      "profile_descs": [
+        "TUBO 3/4 CED 30",
+        "TUBO 3/4 CED 40"
+      ],
+      "machines": [
+        "PENDULO",
+        "SIERRA CINTA"
+      ],
+      "line_count": 9,
+      "total_pieces": 165,
+      "total_length_in": 2761.661,
+      "total_theoretical_kg": 79.26
+    },
+    {
+      "code": "250302000",
+      "name": "TUBO 1 1/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 19.56,
+      "kg_per_m": 3.26,
+      "profile_descs": [
+        "TUBO 1 1/4 CED 40"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 4,
+      "total_pieces": 846,
+      "total_length_in": 2436.732,
+      "total_theoretical_kg": 201.77
+    },
+    {
+      "code": "250303000",
+      "name": "TUBO 1 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 15.0,
+      "kg_per_m": 2.5,
+      "profile_descs": [
+        "TUBO 1 CED 40"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 2,
+      "total_pieces": 51,
+      "total_length_in": 144.0,
+      "total_theoretical_kg": 9.14
+    },
+    {
+      "code": "250305000",
+      "name": "TUBO 3/4 CED 40 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 9.78,
+      "kg_per_m": 1.63,
+      "profile_descs": [
+        "TUBO 3/4 CED 40"
+      ],
+      "machines": [
+        "PENDULO"
+      ],
+      "line_count": 5,
+      "total_pieces": 44,
+      "total_length_in": 358.75,
+      "total_theoretical_kg": 14.85
+    },
+    {
+      "code": "250402000",
+      "name": "TUBO SIN COSTURA 1/2 CED 80 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 9.89,
+      "kg_per_m": 1.6483,
+      "profile_descs": [
+        "TUBO 1/2 CED 80 S/COSTURA"
+      ],
+      "machines": [
+        "PENDULO"
+      ],
+      "line_count": 2,
+      "total_pieces": 144,
+      "total_length_in": 330.0,
+      "total_theoretical_kg": 13.82
+    },
+    {
+      "code": "250403000",
+      "name": "TUBO SIN COSTURA 3/8 CED 80 X 6.00 MTS",
+      "bar_length_m": 6.0,
+      "bar_length_in": 236.2206,
+      "kg_per_bar": 6.6,
+      "kg_per_m": 1.1,
+      "profile_descs": [
+        "TUBO 3/8 CED 80 S/COSTURA"
+      ],
+      "machines": [
+        "PENDULO"
+      ],
+      "line_count": 2,
+      "total_pieces": 110,
+      "total_length_in": 1885.0,
+      "total_theoretical_kg": 52.66
+    },
+    {
+      "code": "300106000",
+      "name": "REDONDO 1018 DIA 1 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 24.28,
+      "kg_per_m": 3.9803,
+      "profile_descs": [
+        "CR 1018 - 1 DIA"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 1,
+      "total_pieces": 24,
+      "total_length_in": 96.0,
+      "total_theoretical_kg": 9.71
+    },
+    {
+      "code": "300107000",
+      "name": "REDONDO 1018 DIA 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 6.04,
+      "kg_per_m": 0.9902,
+      "profile_descs": [
+        "CR 1018 - 1/2 DIA",
+        "REDONDO 1018 DIA 1/2"
+      ],
+      "machines": [
+        "METALERA",
+        "SIERRA CINTA"
+      ],
+      "line_count": 5,
+      "total_pieces": 73,
+      "total_length_in": 821.597,
+      "total_theoretical_kg": 20.67
+    },
+    {
+      "code": "300113000",
+      "name": "REDONDO 1018 DIA 15/16 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 21.65,
+      "kg_per_m": 3.5492,
+      "profile_descs": [
+        "CR 1018 - 15/16 DIA"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 1,
+      "total_pieces": 6,
+      "total_length_in": 591.75,
+      "total_theoretical_kg": 53.35
+    },
+    {
+      "code": "350102000",
+      "name": "REDONDO A36 DIA 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 6.04,
+      "kg_per_m": 0.9902,
+      "profile_descs": [
+        "VARILLA NEGRA 1/2"
+      ],
+      "machines": [
+        "METALERA"
+      ],
+      "line_count": 3,
+      "total_pieces": 117,
+      "total_length_in": 1348.533,
+      "total_theoretical_kg": 33.92
+    },
+    {
+      "code": "350103000",
+      "name": "REDONDO A36 DIA 1/4 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 3.02,
+      "kg_per_m": 0.4951,
+      "profile_descs": [
+        "REDONDO 1/4 DIA",
+        "VARILLA NEGRA 1/4"
+      ],
+      "machines": [
+        "METALERA",
+        "PENDULO"
+      ],
+      "line_count": 2,
+      "total_pieces": 72,
+      "total_length_in": 322.632,
+      "total_theoretical_kg": 4.05
+    },
+    {
+      "code": "350105000",
+      "name": "REDONDO A36 DIA 3/4 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 13.67,
+      "kg_per_m": 2.241,
+      "profile_descs": [
+        "VARILLA NEGRA 3/4"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 1,
+      "total_pieces": 36,
+      "total_length_in": 99.0,
+      "total_theoretical_kg": 5.64
+    },
+    {
+      "code": "450103000",
+      "name": "ANGULO 1/4 X 3 X 3 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 44.47,
+      "kg_per_m": 7.2902,
+      "profile_descs": [
+        "ANGULO 3 X 1/4",
+        "ANGULO 3 X 3 X CAL 1/4"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 3,
+      "total_pieces": 36,
+      "total_length_in": 7033.5,
+      "total_theoretical_kg": 1302.4
+    },
+    {
+      "code": "450201000",
+      "name": "ANGULO 1/8 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 15.6,
+      "kg_per_m": 2.5574,
+      "profile_descs": [
+        "ANGULO 2 X 1/8"
+      ],
+      "machines": [
+        "METALERA"
+      ],
+      "line_count": 1,
+      "total_pieces": 6,
+      "total_length_in": 420.0,
+      "total_theoretical_kg": 27.28
+    },
+    {
+      "code": "450301000",
+      "name": "ANGULO 3/16 X 2 X 2 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 22.15,
+      "kg_per_m": 3.6311,
+      "profile_descs": [
+        "ANGULO 2 X 3/16"
+      ],
+      "machines": [
+        "METALERA"
+      ],
+      "line_count": 8,
+      "total_pieces": 176,
+      "total_length_in": 9879.0,
+      "total_theoretical_kg": 911.15
+    },
+    {
+      "code": "450304000",
+      "name": "ANGULO 3/16 X 3 X 3 X 6.10MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 33.6,
+      "kg_per_m": 5.5082,
+      "profile_descs": [
+        "ANGULO 3 X 3/16"
+      ],
+      "machines": [
+        "METALERA"
+      ],
+      "line_count": 1,
+      "total_pieces": 18,
+      "total_length_in": 76.5,
+      "total_theoretical_kg": 10.7
+    },
+    {
+      "code": "450501000",
+      "name": "SOLERA 1 X 4 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 123.65,
+      "kg_per_m": 20.2705,
+      "profile_descs": [
+        "SOLERA 4 X 1"
+      ],
+      "machines": [
+        "SIERRA CINTA"
+      ],
+      "line_count": 3,
+      "total_pieces": 35,
+      "total_length_in": 1219.0,
+      "total_theoretical_kg": 627.62
+    },
+    {
+      "code": "450801000",
+      "name": "SOLERA 3/16 X 2 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 14.52,
+      "kg_per_m": 2.3803,
+      "profile_descs": [
+        "SOLERA 2 1/2 X 3/16"
+      ],
+      "machines": [
+        "METALERA"
+      ],
+      "line_count": 1,
+      "total_pieces": 4,
+      "total_length_in": 380.0,
+      "total_theoretical_kg": 22.97
+    },
+    {
+      "code": "450901000",
+      "name": "SOLERA 3/8 X 2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 23.12,
+      "kg_per_m": 3.7902,
+      "profile_descs": [
+        "SOLERA 2 X 3/8"
+      ],
+      "machines": [
+        "METALERA"
+      ],
+      "line_count": 23,
+      "total_pieces": 464,
+      "total_length_in": 26280.7445,
+      "total_theoretical_kg": 2530.05
+    },
+    {
+      "code": "450902000",
+      "name": "SOLERA 3/8 X 2 1/2 X 6.10 MTS",
+      "bar_length_m": 6.1,
+      "bar_length_in": 240.1576,
+      "kg_per_bar": 29.0,
+      "kg_per_m": 4.7541,
+      "profile_descs": [
+        "SOLERA 2 1/2 X 3/8"
+      ],
+      "machines": [
+        "METALERA"
+      ],
+      "line_count": 4,
+      "total_pieces": 36,
+      "total_length_in": 7640.96,
+      "total_theoretical_kg": 922.69
+    }
+  ],
+  "machines": [
+    {
+      "name": "METALERA",
+      "line_count": 33,
+      "total_pieces": 584,
+      "stock_codes": [
+        "300107000",
+        "350102000",
+        "350103000",
+        "450201000",
+        "450301000",
+        "450304000",
+        "450801000",
+        "450901000",
+        "450902000"
+      ]
+    },
+    {
+      "name": "PENDULO",
+      "line_count": 49,
+      "total_pieces": 750,
+      "stock_codes": [
+        "250201000",
+        "250202000",
+        "250204000",
+        "250305000",
+        "250402000",
+        "250403000",
+        "350103000"
+      ]
+    },
+    {
+      "name": "SIERRA CINTA",
+      "line_count": 162,
+      "total_pieces": 3985,
+      "stock_codes": [
+        "100201000",
+        "100202000",
+        "100601000",
+        "150203000",
+        "150204000",
+        "150206000",
+        "150212000",
+        "150301000",
+        "150302000",
+        "150304000",
+        "150402000",
+        "150403000",
+        "150601000",
+        "150602000",
+        "150604000",
+        "150605000",
+        "150606000",
+        "150608000",
+        "150617000",
+        "200101000",
+        "200102000",
+        "200201000",
+        "200401000",
+        "200501000",
+        "250101000",
+        "250204000",
+        "250302000",
+        "250303000",
+        "300106000",
+        "300107000",
+        "300113000",
+        "350105000",
+        "450103000",
+        "450501000"
+      ]
+    },
+    {
+      "name": null,
+      "line_count": 13,
+      "total_pieces": 352,
+      "stock_codes": [
+        "450901000"
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08841",
+      "part_no": "GN-B86",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08840",
+      "part_no": "GN-B85",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "missing_cda",
+      "ref": "TK08777",
+      "part_no": "DM-E05",
+      "detail": "empty Codigo de Almacen"
+    },
+    {
+      "type": "length_fraction",
+      "ref": "TK08754",
+      "part_no": "CGT-B01",
+      "detail": "length written as fraction \"70 7/8\" -> 70.875"
+    },
+    {
+      "type": "length_fraction",
+      "ref": "TK08739",
+      "part_no": "DL-A57",
+      "detail": "length written as fraction \"59 1/2\" -> 59.5"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08730",
+      "part_no": "GN-F15",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08720",
+      "part_no": "GN-BD03.4",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08719",
+      "part_no": "GN-BD03.2",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08718",
+      "part_no": "GN-BD03",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08700",
+      "part_no": "GN-B30.7",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08699",
+      "part_no": "GN-B30",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08696",
+      "part_no": "GN-B22",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08694",
+      "part_no": "GN-B17",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08689",
+      "part_no": "GN-B06.3",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08688",
+      "part_no": "GN-B06.2",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "no_cutting_machine",
+      "ref": "TK08687",
+      "part_no": "GN-B06",
+      "detail": "operations: SOLDADURA"
+    },
+    {
+      "type": "missing_cda",
+      "ref": "TK08614",
+      "part_no": "DL-B24",
+      "detail": "empty Codigo de Almacen"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08839",
+      "part_no": "CGT-E18.3",
+      "detail": "ratio=1.159 comp=9.68 theo=8.35"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08836",
+      "part_no": "CGT-E15.3",
+      "detail": "ratio=1.277 comp=4.89 theo=3.83"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08830",
+      "part_no": "CGT-A075M",
+      "detail": "ratio=1.539 comp=127.2 theo=82.63"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08822",
+      "part_no": "CGT-A029.3",
+      "detail": "ratio=1.230 comp=473.04 theo=384.49"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08820",
+      "part_no": "CGT-A030.3",
+      "detail": "ratio=1.251 comp=407.04 theo=325.42"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08819",
+      "part_no": "CGT-J012.3",
+      "detail": "ratio=2.087 comp=296.22 theo=141.92"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08818",
+      "part_no": "CGT-J013.3",
+      "detail": "ratio=2.087 comp=296.22 theo=141.92"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08816",
+      "part_no": "CGT-C065.3",
+      "detail": "ratio=1.305 comp=101.76 theo=77.96"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08815",
+      "part_no": "CGT-C003.3",
+      "detail": "ratio=1.186 comp=49.2 theo=41.5"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08814",
+      "part_no": "CGT-C04.3",
+      "detail": "ratio=1.185 comp=29.04 theo=24.5"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08813",
+      "part_no": "CGT-K032.3",
+      "detail": "ratio=1.296 comp=26.19 theo=20.21"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08810",
+      "part_no": "CGT-A029.2",
+      "detail": "ratio=0.328 comp=24.31 theo=74.09"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08807",
+      "part_no": "CGT-A039.3",
+      "detail": "ratio=0.759 comp=13.49 theo=17.77"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08806",
+      "part_no": "CGT-A079.3",
+      "detail": "ratio=0.759 comp=13.49 theo=17.77"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08805",
+      "part_no": "CGT-A035.5",
+      "detail": "ratio=1.303 comp=50.88 theo=39.05"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08804",
+      "part_no": "CGT-A035.4",
+      "detail": "ratio=1.303 comp=50.88 theo=39.05"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08803",
+      "part_no": "CGT-A030.2",
+      "detail": "ratio=0.760 comp=35.75 theo=47.03"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08801",
+      "part_no": "CGT-C065.2",
+      "detail": "ratio=1.396 comp=20.71 theo=14.83"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08799",
+      "part_no": "CGT-C018.2",
+      "detail": "ratio=1.283 comp=24.6 theo=19.18"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08798",
+      "part_no": "CGT-C04.2",
+      "detail": "ratio=1.283 comp=14.52 theo=11.32"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08797",
+      "part_no": "CGT-C003.2",
+      "detail": "ratio=1.283 comp=24.6 theo=19.18"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08796",
+      "part_no": "SP-14-00141-6.5",
+      "detail": "ratio=0.270 comp=5.21 theo=19.28"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08785",
+      "part_no": "CGT-A02",
+      "detail": "ratio=3.752 comp=18.12 theo=4.83"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08781",
+      "part_no": "CGT-A037.2",
+      "detail": "ratio=1.314 comp=293.69 theo=223.46"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08780",
+      "part_no": "CGT-A036.2",
+      "detail": "ratio=0.760 comp=73.43 theo=96.61"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08771",
+      "part_no": "CGT-K032",
+      "detail": "ratio=1.388 comp=8.73 theo=6.29"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08756",
+      "part_no": "CGT-C065",
+      "detail": "ratio=1.396 comp=25.44 theo=18.22"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08755",
+      "part_no": "CGT-B011",
+      "detail": "ratio=1.152 comp=34.85 theo=30.24"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08752",
+      "part_no": "CGT-J014",
+      "detail": "ratio=5.441 comp=502.13 theo=92.28"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08749",
+      "part_no": "CGT-A075",
+      "detail": "ratio=1.539 comp=127.2 theo=82.63"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08745",
+      "part_no": "CGT-A030",
+      "detail": "ratio=0.760 comp=28.99 theo=38.13"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08742",
+      "part_no": "CGT-A029",
+      "detail": "ratio=0.328 comp=26.28 theo=80.1"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08737",
+      "part_no": "GN-L03",
+      "detail": "ratio=2.426 comp=13.68 theo=5.64"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08735",
+      "part_no": "GN-F23.1",
+      "detail": "ratio=1.198 comp=166.56 theo=139.08"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08734",
+      "part_no": "GN-F23",
+      "detail": "ratio=1.203 comp=93.99 theo=78.13"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08733",
+      "part_no": "GN-F22M",
+      "detail": "ratio=1.198 comp=125.92 theo=105.14"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08732",
+      "part_no": "GN-F22",
+      "detail": "ratio=1.187 comp=226.2 theo=190.56"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08725",
+      "part_no": "GN-C02",
+      "detail": "ratio=1.176 comp=872.64 theo=741.76"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08724",
+      "part_no": "GN-C01",
+      "detail": "ratio=1.183 comp=540.0 theo=456.47"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08723",
+      "part_no": "GN-BD04.3",
+      "detail": "ratio=2.791 comp=341.46 theo=122.36"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08722",
+      "part_no": "GN-BD04.2",
+      "detail": "ratio=1.179 comp=133.04 theo=112.8"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08721",
+      "part_no": "GN-BD04",
+      "detail": "ratio=1.190 comp=227.48 theo=191.24"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08711",
+      "part_no": "GN-B73",
+      "detail": "ratio=1.173 comp=515.28 theo=439.41"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08704",
+      "part_no": "GN-B33",
+      "detail": "ratio=1.564 comp=16.74 theo=10.7"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08702",
+      "part_no": "GN-B32.1",
+      "detail": "ratio=1.182 comp=320.7 theo=271.42"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08701",
+      "part_no": "GN-B32",
+      "detail": "ratio=1.935 comp=32.7 theo=16.9"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08692",
+      "part_no": "GN-B13.8",
+      "detail": "ratio=0.855 comp=90.08 theo=105.3"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08691",
+      "part_no": "GN-B13.5",
+      "detail": "ratio=0.836 comp=85.24 theo=101.92"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08686",
+      "part_no": "GN-B02",
+      "detail": "ratio=1.174 comp=9572.52 theo=8153.5"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08673",
+      "part_no": "GN-A04.2",
+      "detail": "ratio=1.178 comp=148.22 theo=125.86"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08672",
+      "part_no": "GN-A04.1",
+      "detail": "ratio=1.178 comp=337.26 theo=286.31"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08671",
+      "part_no": "F8-C01",
+      "detail": "ratio=1.206 comp=775.04 theo=642.44"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08670",
+      "part_no": "F8-B17",
+      "detail": "ratio=3.146 comp=12.68 theo=4.03"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08669",
+      "part_no": "F8-B16",
+      "detail": "ratio=2.171 comp=17.52 theo=8.07"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08668",
+      "part_no": "F8-B15",
+      "detail": "ratio=1.263 comp=5.0 theo=3.96"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08664",
+      "part_no": "F8-A48",
+      "detail": "ratio=1.234 comp=33.66 theo=27.28"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08662",
+      "part_no": "F8-A45",
+      "detail": "ratio=1.262 comp=1.64 theo=1.3"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08660",
+      "part_no": "F8-A43",
+      "detail": "ratio=1.264 comp=6.6 theo=5.22"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08659",
+      "part_no": "F8-A42",
+      "detail": "ratio=1.260 comp=4.8 theo=3.81"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08658",
+      "part_no": "F8-A41",
+      "detail": "ratio=1.267 comp=1.28 theo=1.01"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08657",
+      "part_no": "F8-A40",
+      "detail": "ratio=1.267 comp=3.18 theo=2.51"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08655",
+      "part_no": "F8-A34",
+      "detail": "ratio=1.264 comp=29.04 theo=22.97"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08654",
+      "part_no": "F8-A32",
+      "detail": "ratio=1.221 comp=25.0 theo=20.47"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08649",
+      "part_no": "F8-A06.2M",
+      "detail": "ratio=1.668 comp=337.08 theo=202.12"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08648",
+      "part_no": "F8-A06.2",
+      "detail": "ratio=1.668 comp=337.08 theo=202.12"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08646",
+      "part_no": "F8-A01.2",
+      "detail": "ratio=1.392 comp=615.52 theo=442.19"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08644",
+      "part_no": "DR-C97",
+      "detail": "ratio=1.187 comp=17.64 theo=14.86"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08641",
+      "part_no": "DR-A29",
+      "detail": "ratio=0.512 comp=1.44 theo=2.81"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08640",
+      "part_no": "DR-A13",
+      "detail": "ratio=1.264 comp=79.32 theo=62.73"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08639",
+      "part_no": "DL-E25",
+      "detail": "ratio=1.475 comp=11.49 theo=7.79"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08635",
+      "part_no": "DL-E08",
+      "detail": "ratio=0.254 comp=2.47 theo=9.71"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08634",
+      "part_no": "DL-E04",
+      "detail": "ratio=1.237 comp=110.94 theo=89.69"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08633",
+      "part_no": "DL-E01",
+      "detail": "ratio=1.267 comp=305.25 theo=240.89"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08630",
+      "part_no": "DL-D72.7",
+      "detail": "ratio=1.185 comp=10.4 theo=8.78"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08628",
+      "part_no": "DL-D59.7",
+      "detail": "ratio=1.526 comp=151.2 theo=99.11"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08627",
+      "part_no": "DL-D59",
+      "detail": "ratio=1.525 comp=123.63 theo=81.09"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08626",
+      "part_no": "DL-D51",
+      "detail": "ratio=1.152 comp=3.95 theo=3.43"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08619",
+      "part_no": "DL-B71",
+      "detail": "ratio=1.233 comp=3.49 theo=2.83"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08618",
+      "part_no": "DL-B66",
+      "detail": "ratio=1.231 comp=6.61 theo=5.37"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08617",
+      "part_no": "DL-B63",
+      "detail": "ratio=1.239 comp=0.88 theo=0.71"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08616",
+      "part_no": "DL-B60",
+      "detail": "ratio=1.395 comp=12.35 theo=8.85"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08615",
+      "part_no": "DL-B34.2",
+      "detail": "ratio=1.576 comp=2.9 theo=1.84"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08614",
+      "part_no": "DL-B24",
+      "detail": "ratio=1.231 comp=18.76 theo=15.24"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08613",
+      "part_no": "DL-B23",
+      "detail": "ratio=1.401 comp=3.04 theo=2.17"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08612",
+      "part_no": "DL-A04",
+      "detail": "ratio=1.191 comp=292.81 theo=245.81"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08611",
+      "part_no": "DL-A02",
+      "detail": "ratio=1.634 comp=249.2 theo=152.55"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08610",
+      "part_no": "DL-A01.4",
+      "detail": "ratio=1.279 comp=1648.22 theo=1288.54"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08609",
+      "part_no": "DL-A01",
+      "detail": "ratio=1.485 comp=470.92 theo=317.17"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08607",
+      "part_no": "C8-B03M",
+      "detail": "ratio=1.855 comp=50.16 theo=27.04"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08606",
+      "part_no": "C8-B03",
+      "detail": "ratio=1.855 comp=50.16 theo=27.04"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08603",
+      "part_no": "C8-A57",
+      "detail": "ratio=1.712 comp=14.74 theo=8.61"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08602",
+      "part_no": "C8-A38",
+      "detail": "ratio=1.712 comp=9.04 theo=5.28"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08601",
+      "part_no": "C8-A37",
+      "detail": "ratio=2.545 comp=5.04 theo=1.98"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08595",
+      "part_no": "C8-A04.1",
+      "detail": "ratio=1.269 comp=55.31 theo=43.59"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08588",
+      "part_no": "BN-B11",
+      "detail": "ratio=2.070 comp=12.48 theo=6.03"
+    },
+    {
+      "type": "component_kg_vs_theoretical",
+      "ref": "TK08587",
+      "part_no": "F8-A01",
+      "detail": "ratio=1.665 comp=307.76 theo=184.81"
+    },
+    {
+      "type": "same_profile_desc_multiple_stock_codes",
+      "ref": "",
+      "part_no": " ",
+      "detail": "\"TUBO 3/4 CED 40\" -> ['250204000', '250305000']"
+    },
+    {
+      "type": "stock_code_multiple_profile_descs",
+      "ref": "",
+      "part_no": "450103000",
+      "detail": "450103000 (ANGULO 1/4 X 3 X 3 X 6.10MTS) <- ['ANGULO 3 X 1/4', 'ANGULO 3 X 3 X CAL 1/4']"
+    },
+    {
+      "type": "stock_code_multiple_profile_descs",
+      "ref": "",
+      "part_no": "150604000",
+      "detail": "150604000 (PTR 3 X 2 CAL 3/16 X 6.10MTS) <- ['PTR 2 X 3 X CAL 3/16', 'PTR 3 X 2 X CAL 3/16']"
+    },
+    {
+      "type": "stock_code_multiple_profile_descs",
+      "ref": "",
+      "part_no": "150608000",
+      "detail": "150608000 (PTR 5 X 2 CAL 3/16 X 12.20MTS) <- ['PTR 2 X 5 X CAL 3/16', 'PTR 5 X 2 X CAL 3/16']"
+    },
+    {
+      "type": "stock_code_multiple_profile_descs",
+      "ref": "",
+      "part_no": "300107000",
+      "detail": "300107000 (REDONDO 1018 DIA 1/2 X 6.10 MTS) <- ['CR 1018 - 1/2 DIA', 'REDONDO 1018 DIA 1/2']"
+    },
+    {
+      "type": "stock_code_multiple_profile_descs",
+      "ref": "",
+      "part_no": "350103000",
+      "detail": "350103000 (REDONDO A36 DIA 1/4 X 6.10 MTS) <- ['REDONDO 1/4 DIA', 'VARILLA NEGRA 1/4']"
+    },
+    {
+      "type": "stock_code_multiple_profile_descs",
+      "ref": "",
+      "part_no": "250204000",
+      "detail": "250204000 (TUBO 3/4 CED 30 X 6.00 MTS) <- ['TUBO 3/4 CED 30', 'TUBO 3/4 CED 40']"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+// Tour of the shell screens. Usage:
+//   node _work/tools/drive.mjs nesting-demo.html _work/tools/steps/shell-tour.mjs _work/tools/out/dark-en
+export default async ({ shot, click, evaluate, wait, hover }) => {
+  await shot('01-start');
+  await click('.mn-pill-cta');
+  await wait('.mn-fp-row');
+  await shot('02-picker');
+  await click('.mn-fp-row');
+  await click('.mn-fp-modal button.mod-cta');
+  await wait(700);
+  await shot('03-parsing');
+  await wait(1800);
+  await shot('04-excel-preview');
+  await click('.mn-banner button.mod-cta');
+  await wait(300);
+  await shot('05-overview');
+  await evaluate(() => App.open('batch-lines'));
+  await shot('06-lines');
+  await click('tr[data-k="TK08843"]');
+  await shot('07-line-detail');
+  await evaluate(() => App.open('data-quality'));
+  await shot('08-dq');
+  await click('button[data-action="assign"]');
+  await wait(200);
+  await shot('09-dq-assigned');
+  await evaluate(() => App.open('material-master'));
+  await shot('10-master');
+  await click('tr[data-k="200101000"]');
+  await shot('11-master-detail');
+  await evaluate(() => { document.querySelector('.mn-tab:nth-child(3)').click(); });
+  await shot('12-parts');
+  await evaluate(() => App.open('machines'));
+  await shot('13-machines');
+  await evaluate(() => App.open('snap-stock'));
+  await shot('14-snap-stock');
+  await evaluate(() => App.open('snap-demand'));
+  await shot('15-snap-demand');
+  await evaluate(() => App.open('audit'));
+  await shot('16-audit');
+  await evaluate(() => App.open('nesting-plan'));
+  await shot('17-nesting-plan');
+  await evaluate(() => App.open('remnants'));
+  await shot('18-remnants');
+};
